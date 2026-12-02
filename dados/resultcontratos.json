@@ -413944,6 +413944,1658 @@
       "itens_extraidos": true,
       "itens_quantidade": 1,
       "itens_atualizados_em": "2026-11-27T23:32:44-03:00"
+    },
+    {
+      "numero": "2-881-2026",
+      "numero_portal": "2-881-2026",
+      "chave_registro": "2-881-2026#65c1110e794a",
+      "licitacao": "PE-144-2026",
+      "data_assinatura": "01/12/2026",
+      "inicio_vigencia": "02/12/2026",
+      "fim_vigencia": "02/12/2027",
+      "orgao": "PREFEITURA MUNICIPAL DE TEIXEIRA DE FREITAS",
+      "tipo_contrato": "24 - Compra de bens - móveis duráveis",
+      "contratado": "G7 IMPORTACAO E EXPORTACAO DE EQUIPAMENTOS ELETRICOS E ELETRONICOS LTDA",
+      "documento_contratado": "43.***.***/0002-**",
+      "objeto": "Contratação de empresa especializada em fornecimento e instalação de CLIMATIZADORES EVAPORATIVOS, a fim de atender às demandas da Secretaria Municipal de Infraestruturae Serviços Urbanos.",
+      "valor": "97.500,00",
+      "aditivos": "0",
+      "situacao": "CONCLUIDO",
+      "emergencial": "Não",
+      "linha_grade": [
+        "1",
+        "2-881-2026",
+        "PE-144-2026",
+        "01/12/2026",
+        "02/12/2026",
+        "02/12/2027",
+        "PREFEITURA MUNICIPAL DE TEIXEIRA DE FREITAS",
+        "24 - Compra de bens - móveis duráveis",
+        "G7 IMPORTACAO E EXPORTACAO DE EQUIPAMENTOS ELETRICOS E ELETRONICOS LTDA",
+        "43.***.***/0002-**",
+        "Contratação de empresa especializada em fornecimento e instalação de CLIMATIZADORES EVAPORATIVOS, a fim de atender às demandas da Secretaria Municipal de Infraestruturae Serviços Urbanos.",
+        "97.500,00",
+        "0",
+        "",
+        "",
+        "",
+        "",
+        "CONCLUIDO",
+        "Não"
+      ],
+      "detalhes_texto": "DETALHES DO CONTRATO\nPREFEITURA MUNICIPAL DE TEIXEIRA DE FREITAS\nTeixeira de Freitas-BA\nNúmero\nData Celebração\nStatus\nValor do Contrato\nÓrgão\nValores dos Aditivos\nTipo Contrato\nNº da Lic\nValor Total Contrato\nDesastre\nLocal da Execução\nNº Proc. Adm\nVeículo de Publicação\nData Início\nData Fim\nPrazo (Meses)\nData Publicação\nVeículo de Publicação\nFavorecido / Contratado\nCPF\nObjeto do Contrato\n \n \n \nNúmero do Aditivo\nData da Celebração\nData da Publicação\nData Início Execução\nData do Término\nValor\nSituação\nAnexo(s)\nObjetivo\nNão existem dados a serem exibidos\n\t\nAditivos\n \n \n \nCód Dotação\nSubelemento\nUnidade\nProjeto/Atividade\nElem. de Despesa\nFonte de Recursos\nValor da Dotação\nValor Utilizado no Contrato\n1\n\t\n10125215000000 - 2026\n\t\n \n\t\n0901 - SECRETARIA MUNICIPAL DE INFRAESTRUTURA E SERVIÇOS URBANOS - 2026\n\t\n1012 - CONSTRUÇÃO E REQUALIFICAÇÃO DE FEIRAS E MERCADOS\n\t\n4490520000 - Equipamentos e Material Permanente\n\t\n15000000 - Recursos não Vinculados de Impostos PM\n\t\n0,00\n\t\n0,00\nDotações\n \t \n \n ",
+      "detalhes_campos": [
+        {
+          "id": "",
+          "nome": "sys",
+          "valor": "PTP",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "formID",
+          "valor": "8825",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "action",
+          "valor": "form",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "param",
+          "valor": "post",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WEBRUN-CSRFTOKEN",
+          "valor": "Pc0xMkkmWDbd9T8IKEvT",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "goto",
+          "valor": "1",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "invisibleFields",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "storedProcedureName",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "storedProcedureParams",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1143919",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1143920",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1143918",
+          "valor": "PREFEITURA MUNICIPAL DE TEIXEIRA DE FREITAS",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1143921",
+          "valor": "Teixeira de Freitas-BA",
+          "tipo": "hidden"
+        },
+        {
+          "id": "WFRInput1143939",
+          "nome": "WFRInput1143939",
+          "valor": "2-881-2026",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143940",
+          "nome": "WFRInput1143940",
+          "valor": "01/12/2026",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143941",
+          "nome": "WFRInput1143941",
+          "valor": "CONCLUIDO",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143942",
+          "nome": "WFRInput1143942",
+          "valor": "97.500,00",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143943",
+          "nome": "WFRInput1143943",
+          "valor": "PREFEITURA MUNICIPAL DE TEIXEIRA DE FREITAS",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143944",
+          "nome": "WFRInput1143944",
+          "valor": "0,00",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143945",
+          "nome": "WFRInput1143945",
+          "valor": "24 - Compra de bens - móveis duráveis",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143946",
+          "nome": "WFRInput1143946",
+          "valor": "PE-144-2026",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143947",
+          "nome": "WFRInput1143947",
+          "valor": "97.500,00",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143948",
+          "nome": "WFRInput1143948",
+          "valor": "Não",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143949",
+          "nome": "WFRInput1143949",
+          "valor": "",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143950",
+          "nome": "WFRInput1143950",
+          "valor": "",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143951",
+          "nome": "WFRInput1143951",
+          "valor": "02/12/2026",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143952",
+          "nome": "WFRInput1143952",
+          "valor": "02/12/2027",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143953",
+          "nome": "WFRInput1143953",
+          "valor": "12",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143954",
+          "nome": "WFRInput1143954",
+          "valor": "",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143955",
+          "nome": "WFRInput1143955",
+          "valor": "DIARIO  OFICIAL DO MUNICIPIO",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143956",
+          "nome": "WFRInput1143956",
+          "valor": "G7 IMPORTACAO E EXPORTACAO DE EQUIPAMENTOS ELETRICOS E ELETRONICOS LTDA",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143957",
+          "nome": "WFRInput1143957",
+          "valor": "43.***.***/0002-**",
+          "tipo": "text"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput377065612",
+          "valor": "63887",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput694657792",
+          "valor": "2-881-2026",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1446625673",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput447225480",
+          "valor": "2026",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1799559694",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput415706965",
+          "valor": "<strong>CNPJ:</strong>",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput92014077",
+          "valor": "<strong>Fundamento Legal:</strong>",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1446625673",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1699479028",
+          "valor": "PREFEITURA MUNICIPAL DE TEIXEIRA DE FREITAS",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput2113523652",
+          "valor": "AVENIDA MARECHAL CASTELO BRANCO, 145",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1230726748",
+          "valor": "CENTRO",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput988951983",
+          "valor": "<img src=\"openImageStreamFromGalery.do?sys=PTP&amp;formID=9745&amp;guid={DC6B3C55-0731-4A66-AE1E-E9EE03C1EF52}\" height=\"12\" width=\"14\" border=\"0\">",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1011143712",
+          "valor": "43817",
+          "tipo": "hidden"
+        }
+      ],
+      "chave_portal": "63887",
+      "itens": [
+        {
+          "descricao": "9900830620 - CLIMATIZADOR EVAPORATIVO",
+          "quantidade": "15",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "6.500,0000",
+          "valor_total": "97.500,0000"
+        }
+      ],
+      "itens_texto": " Número Do Contrato:\n2-881-2026\n \n \n \nProduto\nQuantidade\nPeriodicidade\nLote\nPreço Unitário\nTotal\n1\n\t\n9900830620 - CLIMATIZADOR EVAPORATIVO\n\t\n15\n\t\n1\n\t\nS/L\n\t\n6.500,0000\n\t\n97.500,0000\nItens:\n \t \n \n ",
+      "itens_extraidos": true,
+      "itens_quantidade": 1,
+      "itens_atualizados_em": "2026-12-02T10:20:49-03:00"
+    },
+    {
+      "numero": "2-883-2026",
+      "numero_portal": "2-883-2026",
+      "chave_registro": "2-883-2026#ecb45e52f974",
+      "licitacao": "PE-057-2026",
+      "data_assinatura": "01/12/2026",
+      "inicio_vigencia": "01/12/2026",
+      "fim_vigencia": "01/12/2027",
+      "orgao": "PREFEITURA MUNICIPAL DE TEIXEIRA DE FREITAS",
+      "tipo_contrato": "24 - Compra de bens - móveis duráveis",
+      "contratado": "STONE ASFALTO RAPIDO LTDA",
+      "documento_contratado": "60.***.***/0001-**",
+      "objeto": "Contratação de empresa especializada em fornecimento de MATERIAL ASFÁLTICO DO TIPO CONCRETO BETUMINOSO USINADO A QUENTE (CBUQ), preparado com agregados pétreos e cimento asfáltico de petróleo ? CAP 50/70, para aplicação a frio (material de consumo), a fim de atender as demandas da Secretaria Municipal de Infraestrutura e Serviços Urbanos.",
+      "valor": "194.900,00",
+      "aditivos": "0",
+      "situacao": "CONCLUIDO",
+      "emergencial": "Não",
+      "linha_grade": [
+        "1",
+        "2-883-2026",
+        "PE-057-2026",
+        "01/12/2026",
+        "01/12/2026",
+        "01/12/2027",
+        "PREFEITURA MUNICIPAL DE TEIXEIRA DE FREITAS",
+        "24 - Compra de bens - móveis duráveis",
+        "STONE ASFALTO RAPIDO LTDA",
+        "60.***.***/0001-**",
+        "Contratação de empresa especializada em fornecimento de MATERIAL ASFÁLTICO DO TIPO CONCRETO BETUMINOSO USINADO A QUENTE (CBUQ), preparado com agregados pétreos e cimento asfáltico de petróleo ? CAP 50/70, para aplicação a frio (material de consumo), a fim de atender as demandas da Secretaria Municipal de Infraestrutura e Serviços Urbanos.",
+        "194.900,00",
+        "0",
+        "",
+        "",
+        "",
+        "",
+        "CONCLUIDO",
+        "Não"
+      ],
+      "detalhes_texto": "DETALHES DO CONTRATO\nPREFEITURA MUNICIPAL DE TEIXEIRA DE FREITAS\nTeixeira de Freitas-BA\nNúmero\nData Celebração\nStatus\nValor do Contrato\nÓrgão\nValores dos Aditivos\nTipo Contrato\nNº da Lic\nValor Total Contrato\nDesastre\nLocal da Execução\nNº Proc. Adm\nVeículo de Publicação\nData Início\nData Fim\nPrazo (Meses)\nData Publicação\nVeículo de Publicação\nFavorecido / Contratado\nCPF\nObjeto do Contrato\n \n \n \nNúmero do Aditivo\nData da Celebração\nData da Publicação\nData Início Execução\nData do Término\nValor\nSituação\nAnexo(s)\nObjetivo\nNão existem dados a serem exibidos\n\t\nAditivos\n \n \n \nCód Dotação\nSubelemento\nUnidade\nProjeto/Atividade\nElem. de Despesa\nFonte de Recursos\nValor da Dotação\nValor Utilizado no Contrato\n1\n\t\n10053015000000 - 2026\n\t\n \n\t\n0901 - SECRETARIA MUNICIPAL DE INFRAESTRUTURA E SERVIÇOS URBANOS - 2026\n\t\n1005 - PAVIMENTAÇÃO, CALÇAMENTO E RECUPERAÇÃO DE VIAS PÚBLICAS\n\t\n3390300000 - Material de Consumo\n\t\n15000000 - Recursos não Vinculados de Impostos PM\n\t\n82.000,00\n\t\n0,00\nDotações\n \t \n \n ",
+      "detalhes_campos": [
+        {
+          "id": "",
+          "nome": "sys",
+          "valor": "PTP",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "formID",
+          "valor": "8825",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "action",
+          "valor": "form",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "param",
+          "valor": "post",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WEBRUN-CSRFTOKEN",
+          "valor": "Ku427FWHkTgSbHTEXH2Q",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "goto",
+          "valor": "1",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "invisibleFields",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "storedProcedureName",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "storedProcedureParams",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1143919",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1143920",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1143918",
+          "valor": "PREFEITURA MUNICIPAL DE TEIXEIRA DE FREITAS",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1143921",
+          "valor": "Teixeira de Freitas-BA",
+          "tipo": "hidden"
+        },
+        {
+          "id": "WFRInput1143939",
+          "nome": "WFRInput1143939",
+          "valor": "2-883-2026",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143940",
+          "nome": "WFRInput1143940",
+          "valor": "01/12/2026",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143941",
+          "nome": "WFRInput1143941",
+          "valor": "CONCLUIDO",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143942",
+          "nome": "WFRInput1143942",
+          "valor": "194.900,00",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143943",
+          "nome": "WFRInput1143943",
+          "valor": "PREFEITURA MUNICIPAL DE TEIXEIRA DE FREITAS",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143944",
+          "nome": "WFRInput1143944",
+          "valor": "0,00",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143945",
+          "nome": "WFRInput1143945",
+          "valor": "24 - Compra de bens - móveis duráveis",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143946",
+          "nome": "WFRInput1143946",
+          "valor": "PE-057-2026",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143947",
+          "nome": "WFRInput1143947",
+          "valor": "194.900,00",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143948",
+          "nome": "WFRInput1143948",
+          "valor": "Não",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143949",
+          "nome": "WFRInput1143949",
+          "valor": "",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143950",
+          "nome": "WFRInput1143950",
+          "valor": "",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143951",
+          "nome": "WFRInput1143951",
+          "valor": "01/12/2026",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143952",
+          "nome": "WFRInput1143952",
+          "valor": "01/12/2027",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143953",
+          "nome": "WFRInput1143953",
+          "valor": "12",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143954",
+          "nome": "WFRInput1143954",
+          "valor": "",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143955",
+          "nome": "WFRInput1143955",
+          "valor": "DIARIO  OFICIAL DO MUNICIPIO",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143956",
+          "nome": "WFRInput1143956",
+          "valor": "STONE ASFALTO RAPIDO LTDA",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143957",
+          "nome": "WFRInput1143957",
+          "valor": "60.***.***/0001-**",
+          "tipo": "text"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput377065612",
+          "valor": "63889",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput694657792",
+          "valor": "2-883-2026",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1446625673",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput447225480",
+          "valor": "2026",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1799559694",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput415706965",
+          "valor": "<strong>CNPJ:</strong>",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput92014077",
+          "valor": "<strong>Fundamento Legal:</strong>",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1446625673",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1699479028",
+          "valor": "PREFEITURA MUNICIPAL DE TEIXEIRA DE FREITAS",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput2113523652",
+          "valor": "AVENIDA MARECHAL CASTELO BRANCO, 145",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1230726748",
+          "valor": "CENTRO",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput988951983",
+          "valor": "<img src=\"openImageStreamFromGalery.do?sys=PTP&amp;formID=9745&amp;guid={DC6B3C55-0731-4A66-AE1E-E9EE03C1EF52}\" height=\"12\" width=\"14\" border=\"0\">",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1011143712",
+          "valor": "43572",
+          "tipo": "hidden"
+        }
+      ],
+      "chave_portal": "63889",
+      "itens": [
+        {
+          "descricao": "9900515197 - ASFALTO PRONTO",
+          "quantidade": "5000",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "38,9800",
+          "valor_total": "194.900,0000"
+        }
+      ],
+      "itens_texto": " Número Do Contrato:\n2-883-2026\n \n \n \nProduto\nQuantidade\nPeriodicidade\nLote\nPreço Unitário\nTotal\n1\n\t\n9900515197 - ASFALTO PRONTO\n\t\n5000\n\t\n1\n\t\nS/L\n\t\n38,9800\n\t\n194.900,0000\nItens:\n \t \n \n ",
+      "itens_extraidos": true,
+      "itens_quantidade": 1,
+      "itens_atualizados_em": "2026-12-02T10:20:53-03:00"
+    },
+    {
+      "numero": "3-880-2026",
+      "numero_portal": "3-880-2026",
+      "chave_registro": "3-880-2026#b4760e5cdf91",
+      "licitacao": "PE-145-2026",
+      "data_assinatura": "01/12/2026",
+      "inicio_vigencia": "02/12/2026",
+      "fim_vigencia": "02/12/2027",
+      "orgao": "FUNDO MUNICIPAL DE SAÚDE DE TEIXEIRA DE FREITAS",
+      "tipo_contrato": "23 - Aquisição e fornecimento de bens de consumo",
+      "contratado": "ABSOLUTA SAUDE IMP. EXP. E COMERCIO DE PRODUTOS PARA SAUDE LTDA",
+      "documento_contratado": "30.***.***/0001-**",
+      "objeto": "Contratação de empresa especializada em fornecimento de INSTRUMENTAIS ODONTOLÓGICOS (material de consumo), a fim de atender as demandas da Secretaria Municipal de Saúde.",
+      "valor": "13.238,36",
+      "aditivos": "0",
+      "situacao": "CONCLUIDO",
+      "emergencial": "Não",
+      "linha_grade": [
+        "1",
+        "3-880-2026",
+        "PE-145-2026",
+        "01/12/2026",
+        "02/12/2026",
+        "02/12/2027",
+        "FUNDO MUNICIPAL DE SAÚDE DE TEIXEIRA DE FREITAS",
+        "23 - Aquisição e fornecimento de bens de consumo",
+        "ABSOLUTA SAUDE IMP. EXP. E COMERCIO DE PRODUTOS PARA SAUDE LTDA",
+        "30.***.***/0001-**",
+        "Contratação de empresa especializada em fornecimento de INSTRUMENTAIS ODONTOLÓGICOS (material de consumo), a fim de atender as demandas da Secretaria Municipal de Saúde.",
+        "13.238,36",
+        "0",
+        "",
+        "",
+        "",
+        "",
+        "CONCLUIDO",
+        "Não"
+      ],
+      "detalhes_texto": "DETALHES DO CONTRATO\nFUNDO MUNICIPAL DE SAÚDE DE TEIXEIRA DE FREITAS\nTeixeira de Freitas-BA\nNúmero\nData Celebração\nStatus\nValor do Contrato\nÓrgão\nValores dos Aditivos\nTipo Contrato\nNº da Lic\nValor Total Contrato\nDesastre\nLocal da Execução\nNº Proc. Adm\nVeículo de Publicação\nData Início\nData Fim\nPrazo (Meses)\nData Publicação\nVeículo de Publicação\nFavorecido / Contratado\nCPF\nObjeto do Contrato\n \n \n \nNúmero do Aditivo\nData da Celebração\nData da Publicação\nData Início Execução\nData do Término\nValor\nSituação\nAnexo(s)\nObjetivo\nNão existem dados a serem exibidos\n\t\nAditivos\n \n \n \nCód Dotação\nSubelemento\nUnidade\nProjeto/Atividade\nElem. de Despesa\nFonte de Recursos\nValor da Dotação\nValor Utilizado no Contrato\n1\n\t\n22073015001002 - 2026\n\t\n \n\t\n0802 - FUNDO MUNICIPAL DE SAUDE DE TEIXEIRA DE FREITAS - 2026\n\t\n2207 - MANUTENÇÃO DOS SERVIÇOS DO FUNDO MUNICIPAL DE SAÚDE\n\t\n3390300000 - Material de Consumo\n\t\n15001002 - Recursos não Vinculados de Impostos - FMS\n\t\n14.020.000,00\n\t\n0,00\n\n\n2\n\t\n22013016000000 - 2026\n\t\n \n\t\n0802 - FUNDO MUNICIPAL DE SAUDE DE TEIXEIRA DE FREITAS - 2026\n\t\n2201 - MANUTENÇÃO DAS AÇÕES DA ATENÇÃO PRIMÁRIA EM SAÚDE\n\t\n3390300000 - Material de Consumo\n\t\n16000000 - Transf. de Recursos do SUS - Governo Federal - Bloco de Manutenção das ASPS\n\t\n1.170.000,00\n\t\n0,00\n\n\n3\n\t\n22023016000000 - 2026\n\t\n \n\t\n0802 - FUNDO MUNICIPAL DE SAUDE DE TEIXEIRA DE FREITAS - 2026\n\t\n2202 - MANUTENÇÃO DAS AÇÕES DA ATENÇÃO ESPECIALIZADA EM SAÚDE\n\t\n3390300000 - Material de Consumo\n\t\n16000000 - Transf. de Recursos do SUS - Governo Federal - Bloco de Manutenção das ASPS\n\t\n146.000,00\n\t\n0,00\n\n\n4\n\t\n22023016210000 - 2026\n\t\n \n\t\n0802 - FUNDO MUNICIPAL DE SAUDE DE TEIXEIRA DE FREITAS - 2026\n\t\n2202 - MANUTENÇÃO DAS AÇÕES DA ATENÇÃO ESPECIALIZADA EM SAÚDE\n\t\n3390300000 - Material de Consumo\n\t\n16210000 - Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual\n\t\n650.000,00\n\t\n0,00\nDotações\n \t \n \n ",
+      "detalhes_campos": [
+        {
+          "id": "",
+          "nome": "sys",
+          "valor": "PTP",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "formID",
+          "valor": "8825",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "action",
+          "valor": "form",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "param",
+          "valor": "post",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WEBRUN-CSRFTOKEN",
+          "valor": "P2MxU9gYvjG7I9OlZBne",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "goto",
+          "valor": "1",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "invisibleFields",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "storedProcedureName",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "storedProcedureParams",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1143919",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1143920",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1143918",
+          "valor": "FUNDO MUNICIPAL DE SAÚDE DE TEIXEIRA DE FREITAS",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1143921",
+          "valor": "Teixeira de Freitas-BA",
+          "tipo": "hidden"
+        },
+        {
+          "id": "WFRInput1143939",
+          "nome": "WFRInput1143939",
+          "valor": "3-880-2026",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143940",
+          "nome": "WFRInput1143940",
+          "valor": "01/12/2026",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143941",
+          "nome": "WFRInput1143941",
+          "valor": "CONCLUIDO",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143942",
+          "nome": "WFRInput1143942",
+          "valor": "13.238,36",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143943",
+          "nome": "WFRInput1143943",
+          "valor": "FUNDO MUNICIPAL DE SAÚDE DE TEIXEIRA DE FREITAS",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143944",
+          "nome": "WFRInput1143944",
+          "valor": "0,00",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143945",
+          "nome": "WFRInput1143945",
+          "valor": "23 - Aquisição e fornecimento de bens de consumo",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143946",
+          "nome": "WFRInput1143946",
+          "valor": "PE-145-2026",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143947",
+          "nome": "WFRInput1143947",
+          "valor": "13.238,36",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143948",
+          "nome": "WFRInput1143948",
+          "valor": "Não",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143949",
+          "nome": "WFRInput1143949",
+          "valor": "",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143950",
+          "nome": "WFRInput1143950",
+          "valor": "",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143951",
+          "nome": "WFRInput1143951",
+          "valor": "02/12/2026",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143952",
+          "nome": "WFRInput1143952",
+          "valor": "02/12/2027",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143953",
+          "nome": "WFRInput1143953",
+          "valor": "12",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143954",
+          "nome": "WFRInput1143954",
+          "valor": "02/12/2026",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143955",
+          "nome": "WFRInput1143955",
+          "valor": "DIARIO  OFICIAL DO MUNICIPIO",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143956",
+          "nome": "WFRInput1143956",
+          "valor": "ABSOLUTA SAUDE IMP. EXP. E COMERCIO DE PRODUTOS PARA SAUDE LTDA",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143957",
+          "nome": "WFRInput1143957",
+          "valor": "30.***.***/0001-**",
+          "tipo": "text"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput377065612",
+          "valor": "63890",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput694657792",
+          "valor": "3-880-2026",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1446625673",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput447225480",
+          "valor": "2026",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1799559694",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput415706965",
+          "valor": "<strong>CNPJ:</strong>",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput92014077",
+          "valor": "<strong>Fundamento Legal:</strong>",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1446625673",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1699479028",
+          "valor": "PREFEITURA MUNICIPAL DE TEIXEIRA DE FREITAS",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput2113523652",
+          "valor": "AVENIDA MARECHAL CASTELO BRANCO, 145",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1230726748",
+          "valor": "CENTRO",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput988951983",
+          "valor": "<img src=\"openImageStreamFromGalery.do?sys=PTP&amp;formID=9745&amp;guid={DC6B3C55-0731-4A66-AE1E-E9EE03C1EF52}\" height=\"12\" width=\"14\" border=\"0\">",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1011143712",
+          "valor": "43820",
+          "tipo": "hidden"
+        }
+      ],
+      "chave_portal": "63890",
+      "itens": [
+        {
+          "descricao": "9900515745 - ALVEOLÓTOMO",
+          "quantidade": "10",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "42,2100",
+          "valor_total": "422,1000"
+        },
+        {
+          "descricao": "37439 - BANDEJA cirúrgica",
+          "quantidade": "100",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "19,2900",
+          "valor_total": "1.929,0000"
+        },
+        {
+          "descricao": "37440 - BANDEJA cirúrgica",
+          "quantidade": "100",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "21,4400",
+          "valor_total": "2.144,0000"
+        },
+        {
+          "descricao": "37443 - CABO PARA ESPELHO",
+          "quantidade": "200",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "2,7400",
+          "valor_total": "548,0000"
+        },
+        {
+          "descricao": "9900515747 - CABO, para bisturi, n° 03",
+          "quantidade": "20",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "2,7400",
+          "valor_total": "54,8000"
+        },
+        {
+          "descricao": "37444 - KIT CALCADOR Paiva com 4 peças",
+          "quantidade": "6",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "21,4400",
+          "valor_total": "128,6400"
+        },
+        {
+          "descricao": "37445 - COMPACTADORES de Mc Spadden nº50",
+          "quantidade": "20",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "19,2900",
+          "valor_total": "385,8000"
+        },
+        {
+          "descricao": "37446 - COMPACTADORES de Mc Spadden nº60,",
+          "quantidade": "20",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "19,2900",
+          "valor_total": "385,8000"
+        },
+        {
+          "descricao": "37447 - CUBA uso odontológico",
+          "quantidade": "5",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "6,6800",
+          "valor_total": "33,4000"
+        },
+        {
+          "descricao": "37451 - CURETA DE LUCAS",
+          "quantidade": "100",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "5,9900",
+          "valor_total": "599,0000"
+        },
+        {
+          "descricao": "37453 - CURETA GRACEY n° 11-12",
+          "quantidade": "20",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "6,0000",
+          "valor_total": "120,0000"
+        },
+        {
+          "descricao": "37454 - CURETA GRACEY n° 1-2,",
+          "quantidade": "20",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "6,0000",
+          "valor_total": "120,0000"
+        },
+        {
+          "descricao": "37455 - CURETA GRACEY n° 13-14",
+          "quantidade": "20",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "6,0000",
+          "valor_total": "120,0000"
+        },
+        {
+          "descricao": "9900515749 - CURETA GRACEY n° 3-4",
+          "quantidade": "20",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "6,0000",
+          "valor_total": "120,0000"
+        },
+        {
+          "descricao": "37456 - CURETA GRACEY n° 5-6",
+          "quantidade": "20",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "6,0000",
+          "valor_total": "120,0000"
+        },
+        {
+          "descricao": "37458 - CURETAS, de dentina nº 01",
+          "quantidade": "80",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "4,8000",
+          "valor_total": "384,0000"
+        },
+        {
+          "descricao": "37462 - DESCOLADOR MOLT DISSECTOR",
+          "quantidade": "20",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "14,6000",
+          "valor_total": "292,0000"
+        }
+      ],
+      "itens_texto": " Número Do Contrato:\n3-880-2026\n \n \n \nProduto\nQuantidade\nPeriodicidade\nLote\nPreço Unitário\nTotal\n1\n\t\n9900515745 - ALVEOLÓTOMO\n\t\n10\n\t\n1\n\t\nS/L\n\t\n42,2100\n\t\n422,1000\n\n\n2\n\t\n37439 - BANDEJA cirúrgica\n\t\n100\n\t\n1\n\t\nS/L\n\t\n19,2900\n\t\n1.929,0000\n\n\n3\n\t\n37440 - BANDEJA cirúrgica\n\t\n100\n\t\n1\n\t\nS/L\n\t\n21,4400\n\t\n2.144,0000\n\n\n4\n\t\n37443 - CABO PARA ESPELHO\n\t\n200\n\t\n1\n\t\nS/L\n\t\n2,7400\n\t\n548,0000\n\n\n5\n\t\n9900515747 - CABO, para bisturi, n° 03\n\t\n20\n\t\n1\n\t\nS/L\n\t\n2,7400\n\t\n54,8000\n\n\n6\n\t\n37444 - KIT CALCADOR Paiva com 4 peças\n\t\n6\n\t\n1\n\t\nS/L\n\t\n21,4400\n\t\n128,6400\n\n\n7\n\t\n37445 - COMPACTADORES de Mc Spadden nº50\n\t\n20\n\t\n1\n\t\nS/L\n\t\n19,2900\n\t\n385,8000\n\n\n8\n\t\n37446 - COMPACTADORES de Mc Spadden nº60,\n\t\n20\n\t\n1\n\t\nS/L\n\t\n19,2900\n\t\n385,8000\n\n\n9\n\t\n37447 - CUBA uso odontológico\n\t\n5\n\t\n1\n\t\nS/L\n\t\n6,6800\n\t\n33,4000\n\n\n10\n\t\n37451 - CURETA DE LUCAS\n\t\n100\n\t\n1\n\t\nS/L\n\t\n5,9900\n\t\n599,0000\n\n\n11\n\t\n37453 - CURETA GRACEY n° 11-12\n\t\n20\n\t\n1\n\t\nS/L\n\t\n6,0000\n\t\n120,0000\n\n\n12\n\t\n37454 - CURETA GRACEY n° 1-2,\n\t\n20\n\t\n1\n\t\nS/L\n\t\n6,0000\n\t\n120,0000\n\n\n13\n\t\n37455 - CURETA GRACEY n° 13-14\n\t\n20\n\t\n1\n\t\nS/L\n\t\n6,0000\n\t\n120,0000\n\n\n14\n\t\n9900515749 - CURETA GRACEY n° 3-4\n\t\n20\n\t\n1\n\t\nS/L\n\t\n6,0000\n\t\n120,0000\n\n\n15\n\t\n37456 - CURETA GRACEY n° 5-6\n\t\n20\n\t\n1\n\t\nS/L\n\t\n6,0000\n\t\n120,0000\n\n\n16\n\t\n37458 - CURETAS, de dentina nº 01\n\t\n80\n\t\n1\n\t\nS/L\n\t\n4,8000\n\t\n384,0000\n\n\n17\n\t\n37462 - DESCOLADOR MOLT DISSECTOR\n\t\n20\n\t\n1\n\t\nS/L\n\t\n14,6000\n\t\n292,0000\nItens:\n \t \n \n ",
+      "itens_extraidos": true,
+      "itens_quantidade": 17,
+      "itens_atualizados_em": "2026-12-02T10:20:56-03:00"
+    },
+    {
+      "numero": "2-882-2026",
+      "numero_portal": "2-882-2026",
+      "chave_registro": "2-882-2026#52bc55393af0",
+      "licitacao": "PE-103-2025",
+      "data_assinatura": "01/12/2026",
+      "inicio_vigencia": "02/12/2026",
+      "fim_vigencia": "02/12/2027",
+      "orgao": "PREFEITURA MUNICIPAL DE TEIXEIRA DE FREITAS",
+      "tipo_contrato": "23 - Aquisição e fornecimento de bens de consumo",
+      "contratado": "LEGI DISTRIBUIDORA LTDA",
+      "documento_contratado": "31.***.***/0001-**",
+      "objeto": "Contratação de empresa especializada no fornecimento de MATERIAIS DE LIMPEZA, a fim de atender as necessidades da Secretaria Municipal de Administração e Demais Secretarias",
+      "valor": "1.175.752,92",
+      "aditivos": "0",
+      "situacao": "CONCLUIDO",
+      "emergencial": "Não",
+      "linha_grade": [
+        "1",
+        "2-882-2026",
+        "PE-103-2025",
+        "01/12/2026",
+        "02/12/2026",
+        "02/12/2027",
+        "PREFEITURA MUNICIPAL DE TEIXEIRA DE FREITAS",
+        "23 - Aquisição e fornecimento de bens de consumo",
+        "LEGI DISTRIBUIDORA LTDA",
+        "31.***.***/0001-**",
+        "Contratação de empresa especializada no fornecimento de MATERIAIS DE LIMPEZA, a fim de atender as necessidades da Secretaria Municipal de Administração e Demais Secretarias",
+        "1.175.752,92",
+        "0",
+        "",
+        "",
+        "",
+        "",
+        "CONCLUIDO",
+        "Não"
+      ],
+      "detalhes_texto": "DETALHES DO CONTRATO\nPREFEITURA MUNICIPAL DE TEIXEIRA DE FREITAS\nTeixeira de Freitas-BA\nNúmero\nData Celebração\nStatus\nValor do Contrato\nÓrgão\nValores dos Aditivos\nTipo Contrato\nNº da Lic\nValor Total Contrato\nDesastre\nLocal da Execução\nNº Proc. Adm\nVeículo de Publicação\nData Início\nData Fim\nPrazo (Meses)\nData Publicação\nVeículo de Publicação\nFavorecido / Contratado\nCPF\nObjeto do Contrato\n \n \n \nNúmero do Aditivo\nData da Celebração\nData da Publicação\nData Início Execução\nData do Término\nValor\nSituação\nAnexo(s)\nObjetivo\nNão existem dados a serem exibidos\n\t\nAditivos\n \n \n \nCód Dotação\nSubelemento\nUnidade\nProjeto/Atividade\nElem. de Despesa\nFonte de Recursos\nValor da Dotação\nValor Utilizado no Contrato\n1\n\t\n2038301500 - 2025\n\t\n \n\t\n030000 - SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO - 2025\n\t\n2038 - MANUTENÇÃO DA SEC MUN DE ADMINISTRAÇÃO\n\t\n3390300000 - Material de Consumo\n\t\n1500 - Recursos não Vinculados de Impostos PM\n\t\n2.500.000,00\n\t\n0,00\n\n\n2\n\t\n2207301500 - 2025\n\t\n \n\t\n060100 - FUNDO MUNICIPAL DE SAUDE DE TEIXEIRA DE FREITAS - 2025\n\t\n2207 - GESTÃO DAS AÇÕES DO FUNDO MUNICIPAL DE SAÚDE\n\t\n3390300000 - Material de Consumo\n\t\n1500 - Recursos não Vinculados de Impostos - FMS\n\t\n6.000.000,00\n\t\n0,00\n\n\n3\n\t\n2202301600 - 2025\n\t\n \n\t\n060100 - FUNDO MUNICIPAL DE SAUDE DE TEIXEIRA DE FREITAS - 2025\n\t\n2202 - GESTÃO DAS AÇÕES - BLOCO MEDIA E ALTA COMPLEXIDADE\n\t\n3390300000 - Material de Consumo\n\t\n1600 - Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Federal - Blocode Manutenção das Ações e Serviços Públicos de Saúde\n\t\n13.000.000,00\n\t\n0,00\n\n\n4\n\t\n2301301500 - 2025\n\t\n \n\t\n080000 - SECRETARIA MUNICIPAL DE PROMOÇÃO SOCIAL E CULTURA - 2025\n\t\n2301 - MANUTENÇÃO DAS AÇÕES DA SECRETARIA MUNICIPAL DE PROMOÇÃO SOCIAL E CULTURA\n\t\n3390300000 - Material de Consumo\n\t\n1500 - Recursos não vinculados de Impostos FMAS\n\t\n645.000,00\n\t\n0,00\n\n\n5\n\t\n2053301500 - 2025\n\t\n \n\t\n100100 - FUNDO MUNICIPAL DE EDUCAÇÃO TEIXEIRA DE FREITAS - 2025\n\t\n2053 - GESTÃO DAS AÇÕES DO FUNDO MUNICIPAL DE EDUCAÇÃO\n\t\n3390300000 - Material de Consumo\n\t\n1500 - Recursos não Vinculados de Impostos - FME\n\t\n2.400.000,00\n\t\n0,00\n\n\n6\n\t\n2055301541 - 2025\n\t\n \n\t\n100100 - FUNDO MUNICIPAL DE EDUCAÇÃO TEIXEIRA DE FREITAS - 2025\n\t\n2055 - GESTÃO DO FUNDEB 30% - ENSINO FUNDAMENTAL\n\t\n3390300000 - Material de Consumo\n\t\n1541 - Transferências do FUNDEB - Complementação da União - VAAF\n\t\n3.600.000,00\n\t\n0,00\n\n\n7\n\t\n2342301541 - 2025\n\t\n \n\t\n100100 - FUNDO MUNICIPAL DE EDUCAÇÃO TEIXEIRA DE FREITAS - 2025\n\t\n2342 - GESTÃO DO FUNDEB 30% - ENSINO INFANTIL\n\t\n3390300000 - Material de Consumo\n\t\n1541 - Transferências do FUNDEB - Complementação da União - VAAF\n\t\n1.200.000,00\n\t\n0,00\n\n\n8\n\t\n205230150001 - 2025\n\t\n \n\t\n080800 - FUNDO MUNICIPAL DE CULTURA - 2025\n\t\n2052 - GESTÃO DAS AÇÕES DA CULTURA\n\t\n3390300000 - Material de Consumo\n\t\n1500 - Recursos não Vinculados de Impostos PM\n\t\n300.000,00\n\t\n0,00\nDotações\n \t \n \n ",
+      "detalhes_campos": [
+        {
+          "id": "",
+          "nome": "sys",
+          "valor": "PTP",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "formID",
+          "valor": "8825",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "action",
+          "valor": "form",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "param",
+          "valor": "post",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WEBRUN-CSRFTOKEN",
+          "valor": "r1Lx3UlwJDNTMI4wd7Ur",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "goto",
+          "valor": "1",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "invisibleFields",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "storedProcedureName",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "storedProcedureParams",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1143919",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1143920",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1143918",
+          "valor": "PREFEITURA MUNICIPAL DE TEIXEIRA DE FREITAS",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1143921",
+          "valor": "Teixeira de Freitas-BA",
+          "tipo": "hidden"
+        },
+        {
+          "id": "WFRInput1143939",
+          "nome": "WFRInput1143939",
+          "valor": "2-882-2026",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143940",
+          "nome": "WFRInput1143940",
+          "valor": "01/12/2026",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143941",
+          "nome": "WFRInput1143941",
+          "valor": "CONCLUIDO",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143942",
+          "nome": "WFRInput1143942",
+          "valor": "1.175.752,92",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143943",
+          "nome": "WFRInput1143943",
+          "valor": "PREFEITURA MUNICIPAL DE TEIXEIRA DE FREITAS",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143944",
+          "nome": "WFRInput1143944",
+          "valor": "0,00",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143945",
+          "nome": "WFRInput1143945",
+          "valor": "23 - Aquisição e fornecimento de bens de consumo",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143946",
+          "nome": "WFRInput1143946",
+          "valor": "PE-103-2025",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143947",
+          "nome": "WFRInput1143947",
+          "valor": "1.175.752,92",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143948",
+          "nome": "WFRInput1143948",
+          "valor": "Não",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143949",
+          "nome": "WFRInput1143949",
+          "valor": "",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143950",
+          "nome": "WFRInput1143950",
+          "valor": "",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143951",
+          "nome": "WFRInput1143951",
+          "valor": "02/12/2026",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143952",
+          "nome": "WFRInput1143952",
+          "valor": "02/12/2027",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143953",
+          "nome": "WFRInput1143953",
+          "valor": "12",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143954",
+          "nome": "WFRInput1143954",
+          "valor": "02/12/2026",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143955",
+          "nome": "WFRInput1143955",
+          "valor": "DIARIO  OFICIAL DO MUNICIPIO",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143956",
+          "nome": "WFRInput1143956",
+          "valor": "LEGI DISTRIBUIDORA LTDA",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143957",
+          "nome": "WFRInput1143957",
+          "valor": "31.***.***/0001-**",
+          "tipo": "text"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput377065612",
+          "valor": "63891",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput694657792",
+          "valor": "2-882-2026",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1446625673",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput447225480",
+          "valor": "2026",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1799559694",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput415706965",
+          "valor": "<strong>CNPJ:</strong>",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput92014077",
+          "valor": "<strong>Fundamento Legal:</strong>",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1446625673",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1699479028",
+          "valor": "PREFEITURA MUNICIPAL DE TEIXEIRA DE FREITAS",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput2113523652",
+          "valor": "AVENIDA MARECHAL CASTELO BRANCO, 145",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1230726748",
+          "valor": "CENTRO",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput988951983",
+          "valor": "<img src=\"openImageStreamFromGalery.do?sys=PTP&amp;formID=9745&amp;guid={DC6B3C55-0731-4A66-AE1E-E9EE03C1EF52}\" height=\"12\" width=\"14\" border=\"0\">",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1011143712",
+          "valor": "43194",
+          "tipo": "hidden"
+        }
+      ],
+      "chave_portal": "63891",
+      "itens": [
+        {
+          "descricao": "9900511426 - AGUA SANITÁRIA",
+          "quantidade": "45774",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "2,7000",
+          "valor_total": "123.589,8000"
+        },
+        {
+          "descricao": "36000 - ALCOOL 70%",
+          "quantidade": "26157",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "8,0000",
+          "valor_total": "209.256,0000"
+        },
+        {
+          "descricao": "9900511428 - AMACIANTE LIQUIDO 5 LITROS",
+          "quantidade": "1080",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "19,0000",
+          "valor_total": "20.520,0000"
+        },
+        {
+          "descricao": "33532 - BRILHA ALUMÍNIO",
+          "quantidade": "16092",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "2,5000",
+          "valor_total": "40.230,0000"
+        },
+        {
+          "descricao": "33537 - DESINFETANTE 02 LTS",
+          "quantidade": "17640",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "4,0000",
+          "valor_total": "70.560,0000"
+        },
+        {
+          "descricao": "33538 - DESINFETANTE BACTERICIDA HOSPITALAR",
+          "quantidade": "648",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "60,9200",
+          "valor_total": "39.476,1600"
+        },
+        {
+          "descricao": "33539 - DESINFETANTE LÍQUIDO DE LAVANDA GALÃO 5L",
+          "quantidade": "2880",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "10,9500",
+          "valor_total": "31.536,0000"
+        },
+        {
+          "descricao": "33540 - DESINFETANTE LIQUIDO EM GEL",
+          "quantidade": "540",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "10,0200",
+          "valor_total": "5.410,8000"
+        },
+        {
+          "descricao": "33541 - DESINFETANTE LÍQUIDO PARA HORTIFRUTÍCOLAS 5LT",
+          "quantidade": "58",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "28,6700",
+          "valor_total": "1.662,8600"
+        },
+        {
+          "descricao": "33542 - DESODORIZADOR DE AR SPRAY C/ APROX 400ml/277g",
+          "quantidade": "2610",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "11,6700",
+          "valor_total": "30.458,7000"
+        },
+        {
+          "descricao": "7901700098 - DETERGENTE DESINCRUSTANTE ALCALINO",
+          "quantidade": "10",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "84,9900",
+          "valor_total": "849,9000"
+        },
+        {
+          "descricao": "33543 - DETERGENTE CLORADO EM GEL",
+          "quantidade": "450",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "40,3800",
+          "valor_total": "18.171,0000"
+        },
+        {
+          "descricao": "33545 - DETERGENTE LÍQUIDO CONCENTRADO NEUTRO",
+          "quantidade": "42318",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "1,9000",
+          "valor_total": "80.404,2000"
+        },
+        {
+          "descricao": "9900511432 - DETERGENTE NEUTRO PARA PISO",
+          "quantidade": "2682",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "18,0000",
+          "valor_total": "48.276,0000"
+        },
+        {
+          "descricao": "9900511441 - HIPOCLORITO DE SÓDIO 1%",
+          "quantidade": "1224",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "12,4500",
+          "valor_total": "15.238,8000"
+        },
+        {
+          "descricao": "9900511442 - INSETICIDA EM AEROSSOL",
+          "quantidade": "1728",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "13,1000",
+          "valor_total": "22.636,8000"
+        },
+        {
+          "descricao": "33551 - LIMPA VIDRO COM ÁLCOOL",
+          "quantidade": "2340",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "5,5000",
+          "valor_total": "12.870,0000"
+        },
+        {
+          "descricao": "33552 - LIMPADOR MULTIUSO AROMA DIVERSOS 500ML",
+          "quantidade": "16290",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "4,2000",
+          "valor_total": "68.418,0000"
+        },
+        {
+          "descricao": "33563 - PEDRA SANITÁRIA, BOUQUET 40G",
+          "quantidade": "3798",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "3,0000",
+          "valor_total": "11.394,0000"
+        },
+        {
+          "descricao": "9900511448 - SABÃO DE COCO",
+          "quantidade": "2034",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "15,6000",
+          "valor_total": "31.730,4000"
+        },
+        {
+          "descricao": "33569 - SABÃO EM BARRA 200G NA COR AZUL",
+          "quantidade": "7362",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "12,0000",
+          "valor_total": "88.344,0000"
+        },
+        {
+          "descricao": "7901700096 - SABÃO EM PÓ 400 GRAMAS SACHÊ",
+          "quantidade": "6462",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "3,0000",
+          "valor_total": "19.386,0000"
+        },
+        {
+          "descricao": "7901700097 - SABÃO EM PÓ 800 GRAMAS",
+          "quantidade": "6786",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "6,0000",
+          "valor_total": "40.716,0000"
+        },
+        {
+          "descricao": "9900511449 - SABONETE 0,85GR",
+          "quantidade": "423",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "2,0000",
+          "valor_total": "846,0000"
+        },
+        {
+          "descricao": "9900511450 - SABONETE LÍQUIDO BACTERICIDA",
+          "quantidade": "810",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "38,2100",
+          "valor_total": "30.950,1000"
+        },
+        {
+          "descricao": "33573 - SABONETE LIQUIDO NEUTRO",
+          "quantidade": "2088",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "24,5000",
+          "valor_total": "51.156,0000"
+        },
+        {
+          "descricao": "33572 - SABONETE LÍQUIDO",
+          "quantidade": "720",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "9,7000",
+          "valor_total": "6.984,0000"
+        },
+        {
+          "descricao": "33576 - SODA CAUSTICA",
+          "quantidade": "202",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "16,1100",
+          "valor_total": "3.254,2200"
+        }
+      ],
+      "itens_texto": " Número Do Contrato:\n2-882-2026\n \n \n \nProduto\nQuantidade\nPeriodicidade\nLote\nPreço Unitário\nTotal\n1\n\t\n9900511426 - AGUA SANITÁRIA\n\t\n45774\n\t\n1\n\t\nS/L\n\t\n2,7000\n\t\n123.589,8000\n\n\n2\n\t\n36000 - ALCOOL 70%\n\t\n26157\n\t\n1\n\t\nS/L\n\t\n8,0000\n\t\n209.256,0000\n\n\n3\n\t\n9900511428 - AMACIANTE LIQUIDO 5 LITROS\n\t\n1080\n\t\n1\n\t\nS/L\n\t\n19,0000\n\t\n20.520,0000\n\n\n4\n\t\n33532 - BRILHA ALUMÍNIO\n\t\n16092\n\t\n1\n\t\nS/L\n\t\n2,5000\n\t\n40.230,0000\n\n\n5\n\t\n33537 - DESINFETANTE 02 LTS\n\t\n17640\n\t\n1\n\t\nS/L\n\t\n4,0000\n\t\n70.560,0000\n\n\n6\n\t\n33538 - DESINFETANTE BACTERICIDA HOSPITALAR\n\t\n648\n\t\n1\n\t\nS/L\n\t\n60,9200\n\t\n39.476,1600\n\n\n7\n\t\n33539 - DESINFETANTE LÍQUIDO DE LAVANDA GALÃO 5L\n\t\n2880\n\t\n1\n\t\nS/L\n\t\n10,9500\n\t\n31.536,0000\n\n\n8\n\t\n33540 - DESINFETANTE LIQUIDO EM GEL\n\t\n540\n\t\n1\n\t\nS/L\n\t\n10,0200\n\t\n5.410,8000\n\n\n9\n\t\n33541 - DESINFETANTE LÍQUIDO PARA HORTIFRUTÍCOLAS 5LT\n\t\n58\n\t\n1\n\t\nS/L\n\t\n28,6700\n\t\n1.662,8600\n\n\n10\n\t\n33542 - DESODORIZADOR DE AR SPRAY C/ APROX 400ml/277g\n\t\n2610\n\t\n1\n\t\nS/L\n\t\n11,6700\n\t\n30.458,7000\n\n\n11\n\t\n7901700098 - DETERGENTE DESINCRUSTANTE ALCALINO\n\t\n10\n\t\n1\n\t\nS/L\n\t\n84,9900\n\t\n849,9000\n\n\n12\n\t\n33543 - DETERGENTE CLORADO EM GEL\n\t\n450\n\t\n1\n\t\nS/L\n\t\n40,3800\n\t\n18.171,0000\n\n\n13\n\t\n33545 - DETERGENTE LÍQUIDO CONCENTRADO NEUTRO\n\t\n42318\n\t\n1\n\t\nS/L\n\t\n1,9000\n\t\n80.404,2000\n\n\n14\n\t\n9900511432 - DETERGENTE NEUTRO PARA PISO\n\t\n2682\n\t\n1\n\t\nS/L\n\t\n18,0000\n\t\n48.276,0000\n\n\n15\n\t\n9900511441 - HIPOCLORITO DE SÓDIO 1%\n\t\n1224\n\t\n1\n\t\nS/L\n\t\n12,4500\n\t\n15.238,8000\n\n\n16\n\t\n9900511442 - INSETICIDA EM AEROSSOL\n\t\n1728\n\t\n1\n\t\nS/L\n\t\n13,1000\n\t\n22.636,8000\n\n\n17\n\t\n33551 - LIMPA VIDRO COM ÁLCOOL\n\t\n2340\n\t\n1\n\t\nS/L\n\t\n5,5000\n\t\n12.870,0000\n\n\n18\n\t\n33552 - LIMPADOR MULTIUSO AROMA DIVERSOS 500ML\n\t\n16290\n\t\n1\n\t\nS/L\n\t\n4,2000\n\t\n68.418,0000\n\n\n19\n\t\n33563 - PEDRA SANITÁRIA, BOUQUET 40G\n\t\n3798\n\t\n1\n\t\nS/L\n\t\n3,0000\n\t\n11.394,0000\n\n\n20\n\t\n9900511448 - SABÃO DE COCO\n\t\n2034\n\t\n1\n\t\nS/L\n\t\n15,6000\n\t\n31.730,4000\n\n\n21\n\t\n33569 - SABÃO EM BARRA 200G NA COR AZUL\n\t\n7362\n\t\n1\n\t\nS/L\n\t\n12,0000\n\t\n88.344,0000\n\n\n22\n\t\n7901700096 - SABÃO EM PÓ 400 GRAMAS SACHÊ\n\t\n6462\n\t\n1\n\t\nS/L\n\t\n3,0000\n\t\n19.386,0000\n\n\n23\n\t\n7901700097 - SABÃO EM PÓ 800 GRAMAS\n\t\n6786\n\t\n1\n\t\nS/L\n\t\n6,0000\n\t\n40.716,0000\n\n\n24\n\t\n9900511449 - SABONETE 0,85GR\n\t\n423\n\t\n1\n\t\nS/L\n\t\n2,0000\n\t\n846,0000\n\n\n25\n\t\n9900511450 - SABONETE LÍQUIDO BACTERICIDA\n\t\n810\n\t\n1\n\t\nS/L\n\t\n38,2100\n\t\n30.950,1000\n\n\n26\n\t\n33573 - SABONETE LIQUIDO NEUTRO\n\t\n2088\n\t\n1\n\t\nS/L\n\t\n24,5000\n\t\n51.156,0000\n\n\n27\n\t\n33572 - SABONETE LÍQUIDO\n\t\n720\n\t\n1\n\t\nS/L\n\t\n9,7000\n\t\n6.984,0000\n\n\n28\n\t\n33576 - SODA CAUSTICA\n\t\n202\n\t\n1\n\t\nS/L\n\t\n16,1100\n\t\n3.254,2200\nItens:\n \t \n \n ",
+      "itens_extraidos": true,
+      "itens_quantidade": 28,
+      "itens_atualizados_em": "2026-12-02T10:20:59-03:00"
     }
   ]
 }
