@@ -21,7 +21,7 @@
   <header class="hero"><div class="wrap"><div class="eyebrow">Portal da Transparência</div><h1>Contratos públicos</h1><p>Consulte os contratos, fornecedores, vigência, valores e itens registrados pela Prefeitura Municipal de Teixeira de Freitas.</p></div></header>
   <main>
     <section class="toolbar" aria-label="Filtros de contratos">
-      <input id="search" class="control" type="search" placeholder="Buscar número, fornecedor, objeto…" aria-label="Buscar contratos">
+      <input id="search" class="control" type="search" placeholder="Buscar contrato, fornecedor, objeto ou item…" aria-label="Buscar contratos e itens">
       <select id="year" class="control" aria-label="Filtrar por ano"><option value="">Todos os anos</option></select>
       <select id="sort" class="control" aria-label="Ordenar contratos"><option value="date-desc">Mais recentes</option><option value="date-asc">Mais antigos</option><option value="value-desc">Maior valor</option><option value="number">Número do contrato</option></select>
     </section>
@@ -42,6 +42,14 @@
   const numeric = x => { const n = Number(String(x ?? '').replace(/\./g,'').replace(',','.').replace(/[^\d.-]/g,'')); return Number.isFinite(n) ? n : 0; };
   const parseDate = x => { const m = String(x ?? '').match(/^(\d{2})\/(\d{2})\/(\d{4})$/); return m ? `${m[3]}-${m[2]}-${m[1]}` : ''; };
   function normalizeContract(c){return {...c,numero:c.numero??c.NUMERO_CONTRATO??c.numero_contrato,licitacao:c.licitacao??c.LIC_NUMERO,data_assinatura:c.data_assinatura??c.DATA_CONTRATO,inicio_vigencia:c.inicio_vigencia??c.DATA_INICIO,fim_vigencia:c.fim_vigencia??c.DATA_TERMINO,orgao:c.orgao??c.ORG_NOME,tipo_contrato:c.tipo_contrato??c.TIPO_CONTRATO,contratado:c.contratado??c.CREDOR,documento_contratado:c.documento_contratado??c.DOCUMENTO,objeto:c.objeto??c.CTR_OBJETIVO,valor:c.valor??c.VALOR_CONTRATO,aditivos:c.aditivos??c['QT.Adt.'],situacao:c.situacao??c['Situação'],emergencial:c.emergencial??c.DESASTRE,chave_portal:c.chave_portal??c.CHAVE,itens:Array.isArray(c.itens)?c.itens:(Array.isArray(c.ITENS)?c.ITENS:[])};}
+  function searchableText(c){
+    const itemText=Array.isArray(c.itens)?c.itens.map(item=>{
+      // JSON.stringify inclui todos os campos dos itens, inclusive campos
+      // adicionais ou estruturas legadas em arrays.
+      try{return JSON.stringify(item);}catch{return '';}
+    }).join(' '):'';
+    return [c.numero,c.licitacao,c.contratado,c.objeto,c.orgao,c.tipo_contrato,itemText].join(' ').toLocaleLowerCase('pt-BR');
+  }
   function field(label,value,wide=false){return `<div class="field${wide?' wide':''}"><div class="label">${esc(label)}</div><div class="data">${esc(val(value))}</div></div>`;}
   function renderItem(item){
     // Compatível com os itens estruturados pelo scraper e com linhas legadas em arrays.
@@ -51,7 +59,7 @@
   function contractHtml(c){
     const items = Array.isArray(c.itens) ? c.itens : [];
     const title = c.numero || c.numero_contrato || 'Contrato sem número';
-    const searchText = [title,c.licitacao,c.contratado,c.objeto,c.orgao,c.tipo_contrato].join(' ').toLocaleLowerCase('pt-BR');
+    const searchText = searchableText(c);
     const extractionError = c.erro_detalhe || c.erro_extracao || c.erro_itens;
     const itemsKnown = c.itens_disponiveis === true || items.length > 0;
     const table = items.length ? `<div class="table-scroll"><table class="items"><thead><tr><th>Descrição do item</th><th>Quantidade</th><th>Periodicidade</th><th>Lote</th><th>Valor unitário</th><th>Valor total</th></tr></thead><tbody>${items.map(renderItem).join('')}</tbody></table></div>` : `<div class="empty-items">${extractionError ? `Falha ao coletar os dados deste contrato: ${esc(extractionError)}. Execute novamente o scraper para tentar completar este registro.` : itemsKnown ? 'A consulta dos itens foi concluída e não retornou itens.' : 'Este JSON contém apenas a listagem resumida dos contratos; os itens não estão disponíveis neste arquivo.'}</div>`;
@@ -71,7 +79,7 @@
   function applyFilters(resetPage=true){
     const query=$('search').value.trim().toLocaleLowerCase('pt-BR'), year=$('year').value, sort=$('sort').value;
     let list=[...contracts].filter(c=>{
-      const text=[c.numero,c.licitacao,c.contratado,c.objeto,c.orgao,c.tipo_contrato].join(' ').toLocaleLowerCase('pt-BR');
+      const text=searchableText(c);
       const dt=parseDate(c.data_assinatura);
       return (!query||text.includes(query))&&(!year||dt.startsWith(year+'-'));
     });
