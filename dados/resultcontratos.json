@@ -421283,6 +421283,1354 @@
       "itens_extraidos": true,
       "itens_quantidade": 1,
       "itens_atualizados_em": "2026-12-14T18:23:18-03:00"
+    },
+    {
+      "numero": "4-908-2026",
+      "numero_portal": "4-908-2026",
+      "chave_registro": "4-908-2026#02d47346b766",
+      "licitacao": "PE-157-2026",
+      "data_assinatura": "16/12/2026",
+      "inicio_vigencia": "17/12/2026",
+      "fim_vigencia": "17/12/2027",
+      "orgao": "FUNDO MUN. DE EDUCAÇÃO DE TEIXEIRA DE FREITAS",
+      "tipo_contrato": "24 - Compra de bens - móveis duráveis",
+      "contratado": "MAQTEC MAQUINAS LTDA",
+      "documento_contratado": "46.***.***/0001-**",
+      "objeto": "Contratação de empresa especializada em fornecimento de EQUIPAMENTOS E MATERIAIS PARA APOIO ÀS ATIVIDADES OPERACIONAIS RELACIONADAS À GESTÃO, ORGANIZAÇÃO E LOGÍSTICA DEGÊNEROS ALIMENTÍCIOS (material permanente) e (material de consumo), a fim de atender as demandas da Secretaria Municipal de Educação.",
+      "valor": "379.500,00",
+      "aditivos": "0",
+      "situacao": "CONCLUIDO",
+      "emergencial": "Não",
+      "linha_grade": [
+        "1",
+        "4-908-2026",
+        "PE-157-2026",
+        "16/12/2026",
+        "17/12/2026",
+        "17/12/2027",
+        "FUNDO MUN. DE EDUCAÇÃO DE TEIXEIRA DE FREITAS",
+        "24 - Compra de bens - móveis duráveis",
+        "MAQTEC MAQUINAS LTDA",
+        "46.***.***/0001-**",
+        "Contratação de empresa especializada em fornecimento de EQUIPAMENTOS E MATERIAIS PARA APOIO ÀS ATIVIDADES OPERACIONAIS RELACIONADAS À GESTÃO, ORGANIZAÇÃO E LOGÍSTICA DEGÊNEROS ALIMENTÍCIOS (material permanente) e (material de consumo), a fim de atender as demandas da Secretaria Municipal de Educação.",
+        "379.500,00",
+        "0",
+        "",
+        "",
+        "",
+        "",
+        "CONCLUIDO",
+        "Não"
+      ],
+      "detalhes_texto": "DETALHES DO CONTRATO\nFUNDO MUN. DE EDUCAÇÃO DE TEIXEIRA DE FREITAS\nTeixeira de Freitas-BA\nNúmero\nData Celebração\nStatus\nValor do Contrato\nÓrgão\nValores dos Aditivos\nTipo Contrato\nNº da Lic\nValor Total Contrato\nDesastre\nLocal da Execução\nNº Proc. Adm\nVeículo de Publicação\nData Início\nData Fim\nPrazo (Meses)\nData Publicação\nVeículo de Publicação\nFavorecido / Contratado\nCPF\nObjeto do Contrato\n \n \n \nNúmero do Aditivo\nData da Celebração\nData da Publicação\nData Início Execução\nData do Término\nValor\nSituação\nAnexo(s)\nObjetivo\nNão existem dados a serem exibidos\n\t\nAditivos\n \n \n \nCód Dotação\nSubelemento\nUnidade\nProjeto/Atividade\nElem. de Despesa\nFonte de Recursos\nValor da Dotação\nValor Utilizado no Contrato\n1\n\t\n20535215001001 - 2026\n\t\n \n\t\n1202 - FUNDO MUNICIPAL DE EDUCAÇÃO TEIXEIRA DE FREITAS - 2026\n\t\n2053 - MANUTENÇÃO DOS SERVIÇOS DA SECRETARIA MUNICIPAL DE EDUCAÇÃO\n\t\n4490520000 - Equipamentos e Material Permanente\n\t\n15001001 - Recursos não Vinculados de Impostos - FME\n\t\n2.340.000,00\n\t\n0,00\nDotações\n \t \n \n ",
+      "detalhes_campos": [
+        {
+          "id": "",
+          "nome": "sys",
+          "valor": "PTP",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "formID",
+          "valor": "8825",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "action",
+          "valor": "form",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "param",
+          "valor": "post",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WEBRUN-CSRFTOKEN",
+          "valor": "KwS3Ideky99vG2fIfP0X",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "goto",
+          "valor": "1",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "invisibleFields",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "storedProcedureName",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "storedProcedureParams",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1143919",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1143920",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1143918",
+          "valor": "FUNDO MUN. DE EDUCAÇÃO DE TEIXEIRA DE FREITAS",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1143921",
+          "valor": "Teixeira de Freitas-BA",
+          "tipo": "hidden"
+        },
+        {
+          "id": "WFRInput1143939",
+          "nome": "WFRInput1143939",
+          "valor": "4-908-2026",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143940",
+          "nome": "WFRInput1143940",
+          "valor": "16/12/2026",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143941",
+          "nome": "WFRInput1143941",
+          "valor": "CONCLUIDO",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143942",
+          "nome": "WFRInput1143942",
+          "valor": "379.500,00",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143943",
+          "nome": "WFRInput1143943",
+          "valor": "FUNDO MUN. DE EDUCAÇÃO DE TEIXEIRA DE FREITAS",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143944",
+          "nome": "WFRInput1143944",
+          "valor": "0,00",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143945",
+          "nome": "WFRInput1143945",
+          "valor": "24 - Compra de bens - móveis duráveis",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143946",
+          "nome": "WFRInput1143946",
+          "valor": "PE-157-2026",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143947",
+          "nome": "WFRInput1143947",
+          "valor": "379.500,00",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143948",
+          "nome": "WFRInput1143948",
+          "valor": "Não",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143949",
+          "nome": "WFRInput1143949",
+          "valor": "",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143950",
+          "nome": "WFRInput1143950",
+          "valor": "",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143951",
+          "nome": "WFRInput1143951",
+          "valor": "17/12/2026",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143952",
+          "nome": "WFRInput1143952",
+          "valor": "17/12/2027",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143953",
+          "nome": "WFRInput1143953",
+          "valor": "12",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143954",
+          "nome": "WFRInput1143954",
+          "valor": "",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143955",
+          "nome": "WFRInput1143955",
+          "valor": "DIARIO  OFICIAL DO MUNICIPIO",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143956",
+          "nome": "WFRInput1143956",
+          "valor": "MAQTEC MAQUINAS LTDA",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143957",
+          "nome": "WFRInput1143957",
+          "valor": "46.***.***/0001-**",
+          "tipo": "text"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput377065612",
+          "valor": "63883",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput694657792",
+          "valor": "4-908-2026",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1446625673",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput447225480",
+          "valor": "2026",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1799559694",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput415706965",
+          "valor": "<strong>CNPJ:</strong>",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput92014077",
+          "valor": "<strong>Fundamento Legal:</strong>",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1446625673",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1699479028",
+          "valor": "PREFEITURA MUNICIPAL DE TEIXEIRA DE FREITAS",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput2113523652",
+          "valor": "AVENIDA MARECHAL CASTELO BRANCO, 145",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1230726748",
+          "valor": "CENTRO",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput988951983",
+          "valor": "<img src=\"openImageStreamFromGalery.do?sys=PTP&amp;formID=9745&amp;guid={DC6B3C55-0731-4A66-AE1E-E9EE03C1EF52}\" height=\"12\" width=\"14\" border=\"0\">",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1011143712",
+          "valor": "43835",
+          "tipo": "hidden"
+        }
+      ],
+      "chave_portal": "63883",
+      "itens": [
+        {
+          "descricao": "9900830439 - Empilhadeira contrabalançada elétrica",
+          "quantidade": "2",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "189.750,0000",
+          "valor_total": "379.500,0000"
+        }
+      ],
+      "itens_texto": " Número Do Contrato:\n4-908-2026\n \n \n \nProduto\nQuantidade\nPeriodicidade\nLote\nPreço Unitário\nTotal\n1\n\t\n9900830439 - Empilhadeira contrabalançada elétrica\n\t\n2\n\t\n1\n\t\nS/L\n\t\n189.750,0000\n\t\n379.500,0000\nItens:\n \t \n \n ",
+      "itens_extraidos": true,
+      "itens_quantidade": 1,
+      "itens_atualizados_em": "2026-12-17T08:10:51-03:00"
+    },
+    {
+      "numero": "2-905-2026",
+      "numero_portal": "2-905-2026",
+      "chave_registro": "2-905-2026#d1a75f18cb27",
+      "licitacao": "PE-136-2026",
+      "data_assinatura": "15/12/2026",
+      "inicio_vigencia": "16/12/2026",
+      "fim_vigencia": "16/12/2027",
+      "orgao": "PREFEITURA MUNICIPAL DE TEIXEIRA DE FREITAS",
+      "tipo_contrato": "24 - Compra de bens - móveis duráveis",
+      "contratado": "R.V. DE S. NOVAIS LTDA.",
+      "documento_contratado": "66.***.***/0001-**",
+      "objeto": "Contratação de empresa especializada em fornecimento de COMPUTADORES E NOTEBOOKS (material permanente), a fim de atender as demandas da Secretaria Municipal de Administração edemais secretarias.",
+      "valor": "858.992,50",
+      "aditivos": "0",
+      "situacao": "CONCLUIDO",
+      "emergencial": "Não",
+      "linha_grade": [
+        "1",
+        "2-905-2026",
+        "PE-136-2026",
+        "15/12/2026",
+        "16/12/2026",
+        "16/12/2027",
+        "PREFEITURA MUNICIPAL DE TEIXEIRA DE FREITAS",
+        "24 - Compra de bens - móveis duráveis",
+        "R.V. DE S. NOVAIS LTDA.",
+        "66.***.***/0001-**",
+        "Contratação de empresa especializada em fornecimento de COMPUTADORES E NOTEBOOKS (material permanente), a fim de atender as demandas da Secretaria Municipal de Administração edemais secretarias.",
+        "858.992,50",
+        "0",
+        "",
+        "",
+        "",
+        "",
+        "CONCLUIDO",
+        "Não"
+      ],
+      "detalhes_texto": "DETALHES DO CONTRATO\nPREFEITURA MUNICIPAL DE TEIXEIRA DE FREITAS\nTeixeira de Freitas-BA\nNúmero\nData Celebração\nStatus\nValor do Contrato\nÓrgão\nValores dos Aditivos\nTipo Contrato\nNº da Lic\nValor Total Contrato\nDesastre\nLocal da Execução\nNº Proc. Adm\nVeículo de Publicação\nData Início\nData Fim\nPrazo (Meses)\nData Publicação\nVeículo de Publicação\nFavorecido / Contratado\nCPF\nObjeto do Contrato\n \n \n \nNúmero do Aditivo\nData da Celebração\nData da Publicação\nData Início Execução\nData do Término\nValor\nSituação\nAnexo(s)\nObjetivo\nNão existem dados a serem exibidos\n\t\nAditivos\n \n \n \nCód Dotação\nSubelemento\nUnidade\nProjeto/Atividade\nElem. de Despesa\nFonte de Recursos\nValor da Dotação\nValor Utilizado no Contrato\n1\n\t\n20435215000000 - 2026\n\t\n \n\t\n1601 - SECRETARIA MUNICIPAL DE PROJETOS ESTRATÉGICOS E GERENCIAMENTO DE CONVÊNIOS - 2026\n\t\n2043 - MANUTENÇÃO DOS SERVIÇOS DA SECRETARIA MUNICIPAL DE PROJETO ESTRAT. E GERENC. DE CONVÊNIOS\n\t\n4490520000 - Equipamentos e Material Permanente\n\t\n15000000 - Recursos não Vinculados de Impostos PM\n\t\n24.000,00\n\t\n0,00\n\n\n2\n\t\n20385215000000 - 2026\n\t\n \n\t\n0501 - SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO - 2026\n\t\n2038 - MANUTENÇÃO DA SEC MUN DE ADMINISTRAÇÃO\n\t\n4490520000 - Equipamentos e Material Permanente\n\t\n15000000 - Recursos não Vinculados de Impostos PM\n\t\n300.000,00\n\t\n0,00\n\n\n3\n\t\n20405215000000 - 2026\n\t\n \n\t\n0901 - SECRETARIA MUNICIPAL DE INFRAESTRUTURA E SERVIÇOS URBANOS - 2026\n\t\n2040 - MANUTENÇÃO DOS SERVIÇOS DA SECRETARIA MUNICIPAL DE INFRAESTRUTURA E SERV. URBANOS\n\t\n4490520000 - Equipamentos e Material Permanente\n\t\n15000000 - Recursos não Vinculados de Impostos PM\n\t\n117.000,00\n\t\n0,00\n\n\n4\n\t\n22075215001002 - 2026\n\t\n \n\t\n0802 - FUNDO MUNICIPAL DE SAUDE DE TEIXEIRA DE FREITAS - 2026\n\t\n2207 - MANUTENÇÃO DOS SERVIÇOS DO FUNDO MUNICIPAL DE SAÚDE\n\t\n4490520000 - Equipamentos e Material Permanente\n\t\n15001002 - Recursos não Vinculados de Impostos - FMS\n\t\n585.000,00\n\t\n0,00\n\n\n5\n\t\n23015215000000 - 2026\n\t\n \n\t\n1001 - SECRETARIA MUNICIPAL DE PROMOÇÃO SOCIAL - 2026\n\t\n2301 - MANUTENÇÃO DOS SERVIÇOS DA SEC. MUNICIPAL DE PROMOÇÃO SOCIAL\n\t\n4490520000 - Equipamentos e Material Permanente\n\t\n15000000 - Recursos não vinculados de Impostos FMAS\n\t\n117.000,00\n\t\n0,00\n\n\n6\n\t\n23035215000000 - 2026\n\t\n \n\t\n1001 - SECRETARIA MUNICIPAL DE PROMOÇÃO SOCIAL - 2026\n\t\n2303 - MANUTENÇÃO DAS AÇÕES DO CENTRO DE REFERÊNCIA DE ATENDIMENTO A MULHER - CRAM\n\t\n4490520000 - Equipamentos e Material Permanente\n\t\n15000000 - Recursos não vinculados de Impostos FMAS\n\t\n36.000,00\n\t\n0,00\n\n\n7\n\t\n23055215000000 - 2026\n\t\n \n\t\n1002 - FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL - 2026\n\t\n2305 - FORTALECIMENTO DO CONTROLE SOCIAL (CMAS)\n\t\n4490520000 - Equipamentos e Material Permanente\n\t\n15000000 - Recursos não vinculados de Impostos FMAS\n\t\n5.000,00\n\t\n0,00\n\n\n8\n\t\n23185216600000 - 2026\n\t\n \n\t\n1002 - FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL - 2026\n\t\n2318 - BLOCO DE GESTÃO DO PROGRAMA BOLSA FAMÍLIA E CADASTRO ÚNICO\n\t\n4490520000 - Equipamentos e Material Permanente\n\t\n16600000 - Transferência de Recursos do Fundo Nacional de Assistência Social - FNAS\n\t\n234.000,00\n\t\n0,00\n\n\n9\n\t\n23375216600000 - 2026\n\t\n \n\t\n1002 - FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL - 2026\n\t\n2337 - BLOCO DA PROTEÇÃO SOCIAL BÁSICA\n\t\n4490520000 - Equipamentos e Material Permanente\n\t\n16600000 - Transferência de Recursos do Fundo Nacional de Assistência Social - FNAS\n\t\n117.000,00\n\t\n0,00\n\n\n10\n\t\n23385216600000 - 2026\n\t\n \n\t\n1002 - FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL - 2026\n\t\n2338 - BLOCO DA PROTEÇÃO SOCIAL ESPECIAL DE MÉDIA E ALTA COMPLEXIDADE (MAC)\n\t\n4490520000 - Equipamentos e Material Permanente\n\t\n16600000 - Transferência de Recursos do Fundo Nacional de Assistência Social - FNAS\n\t\n59.000,00\n\t\n0,00\n\n\n11\n\t\n20535215001001 - 2026\n\t\n \n\t\n1202 - FUNDO MUNICIPAL DE EDUCAÇÃO TEIXEIRA DE FREITAS - 2026\n\t\n2053 - MANUTENÇÃO DOS SERVIÇOS DA SECRETARIA MUNICIPAL DE EDUCAÇÃO\n\t\n4490520000 - Equipamentos e Material Permanente\n\t\n15001001 - Recursos não Vinculados de Impostos - FME\n\t\n2.340.000,00\n\t\n0,00\n\n\n12\n\t\n20555215420000 - 2026\n\t\n \n\t\n1202 - FUNDO MUNICIPAL DE EDUCAÇÃO TEIXEIRA DE FREITAS - 2026\n\t\n2055 - MANUTENÇÃO DAS ATIVIDADES DO ENSINO FUNDAMENTAL\n\t\n4490520000 - Equipamentos e Material Permanente\n\t\n15420000 - Transferências do FUNDEB - Complementação da União - VAAT\n\t\n1.000.000,00\n\t\n0,00\n\n\n13\n\t\n22025216000000 - 2026\n\t\n \n\t\n0802 - FUNDO MUNICIPAL DE SAUDE DE TEIXEIRA DE FREITAS - 2026\n\t\n2202 - MANUTENÇÃO DAS AÇÕES DA ATENÇÃO ESPECIALIZADA EM SAÚDE\n\t\n4490520000 - Equipamentos e Material Permanente\n\t\n16000000 - Transf. de Recursos do SUS - Governo Federal - Bloco de Manutenção das ASPS\n\t\n1.287.000,00\n\t\n0,00\n\n\n14\n\t\n23535216600000 - 2026\n\t\n \n\t\n1002 - FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL - 2026\n\t\n2353 - PROCADSUAS\n\t\n4490520000 - Equipamentos e Material Permanente\n\t\n16600000 - Transferência de Recursos do Fundo Nacional de Assistência Social - FNAS\n\t\n6.000,00\n\t\n0,00\n\n\n15\n\t\n20555215500000 - 2026\n\t\n \n\t\n1202 - FUNDO MUNICIPAL DE EDUCAÇÃO TEIXEIRA DE FREITAS - 2026\n\t\n2055 - MANUTENÇÃO DAS ATIVIDADES DO ENSINO FUNDAMENTAL\n\t\n4490520000 - Equipamentos e Material Permanente\n\t\n15500000 - Transferência do Salário-Educação\n\t\n468.000,00\n\t\n0,00\n\n\n16\n\t\n23435215420000 - 2026\n\t\n \n\t\n1202 - FUNDO MUNICIPAL DE EDUCAÇÃO TEIXEIRA DE FREITAS - 2026\n\t\n2343 - MANUTENÇÃO DAS ATIVIDADES DO ENSINO INFANTIL - PRÉ-ESCOLA\n\t\n4490520000 - Equipamentos e Material Permanente\n\t\n15420000 - Transferências do FUNDEB - Complementação da União - VAAT\n\t\n525.000,00\n\t\n0,00\n\n\n17\n\t\n22015216000000 - 2026\n\t\n \n\t\n0802 - FUNDO MUNICIPAL DE SAUDE DE TEIXEIRA DE FREITAS - 2026\n\t\n2201 - MANUTENÇÃO DAS AÇÕES DA ATENÇÃO PRIMÁRIA EM SAÚDE\n\t\n4490520000 - Equipamentos e Material Permanente\n\t\n16000000 - Transf. de Recursos do SUS - Governo Federal - Bloco de Manutenção das ASPS\n\t\n0,00\n\t\n0,00\n\n\n18\n\t\n20555215400000 - 2026\n\t\n \n\t\n1202 - FUNDO MUNICIPAL DE EDUCAÇÃO TEIXEIRA DE FREITAS - 2026\n\t\n2055 - MANUTENÇÃO DAS ATIVIDADES DO ENSINO FUNDAMENTAL\n\t\n4490520000 - Equipamentos e Material Permanente\n\t\n15400000 - Transferências do FUNDEB - Impostos e Transferências de Impostos\n\t\n0,00\n\t\n0,00\n\n\n19\n\t\n20555215410000 - 2026\n\t\n \n\t\n1202 - FUNDO MUNICIPAL DE EDUCAÇÃO TEIXEIRA DE FREITAS - 2026\n\t\n2055 - MANUTENÇÃO DAS ATIVIDADES DO ENSINO FUNDAMENTAL\n\t\n4490520000 - Equipamentos e Material Permanente\n\t\n15410000 - Transferências do FUNDEB - Complementação da União - VAAF\n\t\n0,00\n\t\n0,00\n\n\n20\n\t\n23425215410000 - 2026\n\t\n \n\t\n1202 - FUNDO MUNICIPAL DE EDUCAÇÃO TEIXEIRA DE FREITAS - 2026\n\t\n2342 - MANUTENÇÃO DAS ATIVIDADES DO ENSINO INFANTIL - CRECHE\n\t\n4490520000 - Equipamentos e Material Permanente\n\t\n15410000 - Transferências do FUNDEB - Complementação da União - VAAF\n\t\n0,00\n\t\n0,00\n\n\n21\n\t\n23425215400000 - 2026\n\t\n \n\t\n1202 - FUNDO MUNICIPAL DE EDUCAÇÃO TEIXEIRA DE FREITAS - 2026\n\t\n2342 - MANUTENÇÃO DAS ATIVIDADES DO ENSINO INFANTIL - CRECHE\n\t\n4490520000 - Equipamentos e Material Permanente\n\t\n15400000 - Transferências do FUNDEB - Impostos e Transferências de Impostos\n\t\n0,00\n\t\n0,00\n\n\n22\n\t\n23435215410000 - 2026\n\t\n \n\t\n1202 - FUNDO MUNICIPAL DE EDUCAÇÃO TEIXEIRA DE FREITAS - 2026\n\t\n2343 - MANUTENÇÃO DAS ATIVIDADES DO ENSINO INFANTIL - PRÉ-ESCOLA\n\t\n4490520000 - Equipamentos e Material Permanente\n\t\n15410000 - Transferências do FUNDEB - Complementação da União - VAAF\n\t\n0,00\n\t\n0,00\n\n\n23\n\t\n22025216210000 - 2026\n\t\n \n\t\n0802 - FUNDO MUNICIPAL DE SAUDE DE TEIXEIRA DE FREITAS - 2026\n\t\n2202 - MANUTENÇÃO DAS AÇÕES DA ATENÇÃO ESPECIALIZADA EM SAÚDE\n\t\n4490520000 - Equipamentos e Material Permanente\n\t\n16210000 - Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual\n\t\n0,00\n\t\n0,00\n\n\n24\n\t\n23195216610000 - 2026\n\t\n \n\t\n1002 - FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL - 2026\n\t\n2319 - BLOCO DE GESTÃO DO SUAS - IGD-SUAS\n\t\n4490520000 - Equipamentos e Material Permanente\n\t\n16610000 - Transferência de Recursos dos Fundos Estaduais de Assistência Social - FEAS\n\t\n0,00\n\t\n0,00\n\n\n25\n\t\n20525215000000 - 2026\n\t\n \n\t\n1802 - FUNDO MUNICIPAL DE CULTURA - 2026\n\t\n2052 - MANUTENÇÃO DAS ATIVIDADES CULTURAIS E TRADICIONAIS DO MUNICÍPIO\n\t\n4490520000 - Equipamentos e Material Permanente\n\t\n15000000 - Recursos não Vinculados de Impostos PM\n\t\n24.000,00\n\t\n0,00\n\n\n26\n\t\n20525217190000 - 2026\n\t\n \n\t\n1802 - FUNDO MUNICIPAL DE CULTURA - 2026\n\t\n2052 - MANUTENÇÃO DAS ATIVIDADES CULTURAIS E TRADICIONAIS DO MUNICÍPIO\n\t\n4490520000 - Equipamentos e Material Permanente\n\t\n17190000 - Transferências da Política Nacional Aldir Blanc de Fomento à Cultura - Lei nº 14.399/2022\n\t\n147.000,00\n\t\n0,00\nDotações\n \t \n \n ",
+      "detalhes_campos": [
+        {
+          "id": "",
+          "nome": "sys",
+          "valor": "PTP",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "formID",
+          "valor": "8825",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "action",
+          "valor": "form",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "param",
+          "valor": "post",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WEBRUN-CSRFTOKEN",
+          "valor": "Wj2Lyoiy0TQZvLMaFLOb",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "goto",
+          "valor": "1",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "invisibleFields",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "storedProcedureName",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "storedProcedureParams",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1143919",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1143920",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1143918",
+          "valor": "PREFEITURA MUNICIPAL DE TEIXEIRA DE FREITAS",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1143921",
+          "valor": "Teixeira de Freitas-BA",
+          "tipo": "hidden"
+        },
+        {
+          "id": "WFRInput1143939",
+          "nome": "WFRInput1143939",
+          "valor": "2-905-2026",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143940",
+          "nome": "WFRInput1143940",
+          "valor": "15/12/2026",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143941",
+          "nome": "WFRInput1143941",
+          "valor": "CONCLUIDO",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143942",
+          "nome": "WFRInput1143942",
+          "valor": "858.992,50",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143943",
+          "nome": "WFRInput1143943",
+          "valor": "PREFEITURA MUNICIPAL DE TEIXEIRA DE FREITAS",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143944",
+          "nome": "WFRInput1143944",
+          "valor": "0,00",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143945",
+          "nome": "WFRInput1143945",
+          "valor": "24 - Compra de bens - móveis duráveis",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143946",
+          "nome": "WFRInput1143946",
+          "valor": "PE-136-2026",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143947",
+          "nome": "WFRInput1143947",
+          "valor": "858.992,50",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143948",
+          "nome": "WFRInput1143948",
+          "valor": "Não",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143949",
+          "nome": "WFRInput1143949",
+          "valor": "",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143950",
+          "nome": "WFRInput1143950",
+          "valor": "",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143951",
+          "nome": "WFRInput1143951",
+          "valor": "16/12/2026",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143952",
+          "nome": "WFRInput1143952",
+          "valor": "16/12/2027",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143953",
+          "nome": "WFRInput1143953",
+          "valor": "12",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143954",
+          "nome": "WFRInput1143954",
+          "valor": "",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143955",
+          "nome": "WFRInput1143955",
+          "valor": "DIARIO  OFICIAL DO MUNICIPIO",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143956",
+          "nome": "WFRInput1143956",
+          "valor": "R.V. DE S. NOVAIS LTDA.",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143957",
+          "nome": "WFRInput1143957",
+          "valor": "66.***.***/0001-**",
+          "tipo": "text"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput377065612",
+          "valor": "63957",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput694657792",
+          "valor": "2-905-2026",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1446625673",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput447225480",
+          "valor": "2026",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1799559694",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput415706965",
+          "valor": "<strong>CNPJ:</strong>",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput92014077",
+          "valor": "<strong>Fundamento Legal:</strong>",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1446625673",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1699479028",
+          "valor": "PREFEITURA MUNICIPAL DE TEIXEIRA DE FREITAS",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput2113523652",
+          "valor": "AVENIDA MARECHAL CASTELO BRANCO, 145",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1230726748",
+          "valor": "CENTRO",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput988951983",
+          "valor": "<img src=\"openImageStreamFromGalery.do?sys=PTP&amp;formID=9745&amp;guid={DC6B3C55-0731-4A66-AE1E-E9EE03C1EF52}\" height=\"12\" width=\"14\" border=\"0\">",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1011143712",
+          "valor": "43833",
+          "tipo": "hidden"
+        }
+      ],
+      "chave_portal": "63957",
+      "itens": [
+        {
+          "descricao": "9900830616 - NOTEBOOK DE ALTO DESEMPENHO",
+          "quantidade": "11",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "7.916,0000",
+          "valor_total": "87.076,0000"
+        },
+        {
+          "descricao": "37723 - NOTEBOOK DE DESEMPENHO INTERMEDIÁRIO",
+          "quantidade": "101",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "4.955,7500",
+          "valor_total": "500.530,7500"
+        },
+        {
+          "descricao": "9900830617 - NOTEBOOK DE DESEMPENHO BÁSICO",
+          "quantidade": "20",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "3.539,0000",
+          "valor_total": "70.780,0000"
+        },
+        {
+          "descricao": "9909911369 - NOTEBOOK DE ALTO DESEMPENHO:Processador de arquitetura x86-64,",
+          "quantidade": "2",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "7.916,0000",
+          "valor_total": "15.832,0000"
+        },
+        {
+          "descricao": "37808 - NOTEBOOK DE DESEMPENHO INTERMEDIÁRIO:Processador de arquitetura x86-64,",
+          "quantidade": "33",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "4.955,7500",
+          "valor_total": "163.539,7500"
+        },
+        {
+          "descricao": "37809 - NOTEBOOK DE DESEMPENHO BÁSICO:: Processador de arquitetura x86-64,",
+          "quantidade": "6",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "3.539,0000",
+          "valor_total": "21.234,0000"
+        }
+      ],
+      "itens_texto": " Número Do Contrato:\n2-905-2026\n \n \n \nProduto\nQuantidade\nPeriodicidade\nLote\nPreço Unitário\nTotal\n1\n\t\n9900830616 - NOTEBOOK DE ALTO DESEMPENHO\n\t\n11\n\t\n1\n\t\nS/L\n\t\n7.916,0000\n\t\n87.076,0000\n\n\n2\n\t\n37723 - NOTEBOOK DE DESEMPENHO INTERMEDIÁRIO\n\t\n101\n\t\n1\n\t\nS/L\n\t\n4.955,7500\n\t\n500.530,7500\n\n\n3\n\t\n9900830617 - NOTEBOOK DE DESEMPENHO BÁSICO\n\t\n20\n\t\n1\n\t\nS/L\n\t\n3.539,0000\n\t\n70.780,0000\n\n\n4\n\t\n9909911369 - NOTEBOOK DE ALTO DESEMPENHO:Processador de arquitetura x86-64,\n\t\n2\n\t\n1\n\t\nS/L\n\t\n7.916,0000\n\t\n15.832,0000\n\n\n5\n\t\n37808 - NOTEBOOK DE DESEMPENHO INTERMEDIÁRIO:Processador de arquitetura x86-64,\n\t\n33\n\t\n1\n\t\nS/L\n\t\n4.955,7500\n\t\n163.539,7500\n\n\n6\n\t\n37809 - NOTEBOOK DE DESEMPENHO BÁSICO:: Processador de arquitetura x86-64,\n\t\n6\n\t\n1\n\t\nS/L\n\t\n3.539,0000\n\t\n21.234,0000\nItens:\n \t \n \n ",
+      "itens_extraidos": true,
+      "itens_quantidade": 6,
+      "itens_atualizados_em": "2026-12-17T08:10:55-03:00"
+    },
+    {
+      "numero": "2-904-2026",
+      "numero_portal": "2-904-2026",
+      "chave_registro": "2-904-2026#e1bfd1a1b83c",
+      "licitacao": "PE-119-2025",
+      "data_assinatura": "14/12/2026",
+      "inicio_vigencia": "15/12/2026",
+      "fim_vigencia": "15/12/2027",
+      "orgao": "PREFEITURA MUNICIPAL DE TEIXEIRA DE FREITAS",
+      "tipo_contrato": "23 - Aquisição e fornecimento de bens de consumo",
+      "contratado": "BAHIA LUMI ILUMINACAO E MATERIAL PARA CONSTRUCAO LTDA",
+      "documento_contratado": "39.***.***/0001-**",
+      "objeto": "Contratação de empresa especializada no fornecimento de MATERIAIS ELÉTRICOS, a fim de atender às necessidades da Secretaria Municipal de Infraestrutura e Serviços Urbanos.",
+      "valor": "3.597,00",
+      "aditivos": "0",
+      "situacao": "CONCLUIDO",
+      "emergencial": "Não",
+      "linha_grade": [
+        "1",
+        "2-904-2026",
+        "PE-119-2025",
+        "14/12/2026",
+        "15/12/2026",
+        "15/12/2027",
+        "PREFEITURA MUNICIPAL DE TEIXEIRA DE FREITAS",
+        "23 - Aquisição e fornecimento de bens de consumo",
+        "BAHIA LUMI ILUMINACAO E MATERIAL PARA CONSTRUCAO LTDA",
+        "39.***.***/0001-**",
+        "Contratação de empresa especializada no fornecimento de MATERIAIS ELÉTRICOS, a fim de atender às necessidades da Secretaria Municipal de Infraestrutura e Serviços Urbanos.",
+        "3.597,00",
+        "0",
+        "",
+        "",
+        "",
+        "",
+        "CONCLUIDO",
+        "Não"
+      ],
+      "detalhes_texto": "DETALHES DO CONTRATO\nPREFEITURA MUNICIPAL DE TEIXEIRA DE FREITAS\nTeixeira de Freitas-BA\nNúmero\nData Celebração\nStatus\nValor do Contrato\nÓrgão\nValores dos Aditivos\nTipo Contrato\nNº da Lic\nValor Total Contrato\nDesastre\nLocal da Execução\nNº Proc. Adm\nVeículo de Publicação\nData Início\nData Fim\nPrazo (Meses)\nData Publicação\nVeículo de Publicação\nFavorecido / Contratado\nCPF\nObjeto do Contrato\n \n \n \nNúmero do Aditivo\nData da Celebração\nData da Publicação\nData Início Execução\nData do Término\nValor\nSituação\nAnexo(s)\nObjetivo\nNão existem dados a serem exibidos\n\t\nAditivos\n \n \n \nCód Dotação\nSubelemento\nUnidade\nProjeto/Atividade\nElem. de Despesa\nFonte de Recursos\nValor da Dotação\nValor Utilizado no Contrato\n1\n\t\n20293015000000 - 2026\n\t\n \n\t\n0901 - SECRETARIA MUNICIPAL DE INFRAESTRUTURA E SERVIÇOS URBANOS - 2026\n\t\n2029 - MANUTENÇÃO DOS SERVIÇOS DE ILUMINAÇÃO PÚBLICA\n\t\n3390300000 - Material de Consumo\n\t\n15000000 - Recursos não Vinculados de Impostos PM\n\t\n0,00\n\t\n0,00\nDotações\n \t \n \n ",
+      "detalhes_campos": [
+        {
+          "id": "",
+          "nome": "sys",
+          "valor": "PTP",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "formID",
+          "valor": "8825",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "action",
+          "valor": "form",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "param",
+          "valor": "post",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WEBRUN-CSRFTOKEN",
+          "valor": "Emd76kyNUTFPcUAWExwK",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "goto",
+          "valor": "1",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "invisibleFields",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "storedProcedureName",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "storedProcedureParams",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1143919",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1143920",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1143918",
+          "valor": "PREFEITURA MUNICIPAL DE TEIXEIRA DE FREITAS",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1143921",
+          "valor": "Teixeira de Freitas-BA",
+          "tipo": "hidden"
+        },
+        {
+          "id": "WFRInput1143939",
+          "nome": "WFRInput1143939",
+          "valor": "2-904-2026",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143940",
+          "nome": "WFRInput1143940",
+          "valor": "14/12/2026",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143941",
+          "nome": "WFRInput1143941",
+          "valor": "CONCLUIDO",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143942",
+          "nome": "WFRInput1143942",
+          "valor": "3.597,00",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143943",
+          "nome": "WFRInput1143943",
+          "valor": "PREFEITURA MUNICIPAL DE TEIXEIRA DE FREITAS",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143944",
+          "nome": "WFRInput1143944",
+          "valor": "0,00",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143945",
+          "nome": "WFRInput1143945",
+          "valor": "23 - Aquisição e fornecimento de bens de consumo",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143946",
+          "nome": "WFRInput1143946",
+          "valor": "PE-119-2025",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143947",
+          "nome": "WFRInput1143947",
+          "valor": "3.597,00",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143948",
+          "nome": "WFRInput1143948",
+          "valor": "Não",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143949",
+          "nome": "WFRInput1143949",
+          "valor": "",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143950",
+          "nome": "WFRInput1143950",
+          "valor": "",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143951",
+          "nome": "WFRInput1143951",
+          "valor": "15/12/2026",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143952",
+          "nome": "WFRInput1143952",
+          "valor": "15/12/2027",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143953",
+          "nome": "WFRInput1143953",
+          "valor": "12",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143954",
+          "nome": "WFRInput1143954",
+          "valor": "",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143955",
+          "nome": "WFRInput1143955",
+          "valor": "DIARIO  OFICIAL DO MUNICIPIO",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143956",
+          "nome": "WFRInput1143956",
+          "valor": "BAHIA LUMI ILUMINACAO E MATERIAL PARA CONSTRUCAO LTDA",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143957",
+          "nome": "WFRInput1143957",
+          "valor": "39.***.***/0001-**",
+          "tipo": "text"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput377065612",
+          "valor": "63938",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput694657792",
+          "valor": "2-904-2026",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1446625673",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput447225480",
+          "valor": "2026",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1799559694",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput415706965",
+          "valor": "<strong>CNPJ:</strong>",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput92014077",
+          "valor": "<strong>Fundamento Legal:</strong>",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1446625673",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1699479028",
+          "valor": "PREFEITURA MUNICIPAL DE TEIXEIRA DE FREITAS",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput2113523652",
+          "valor": "AVENIDA MARECHAL CASTELO BRANCO, 145",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1230726748",
+          "valor": "CENTRO",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput988951983",
+          "valor": "<img src=\"openImageStreamFromGalery.do?sys=PTP&amp;formID=9745&amp;guid={DC6B3C55-0731-4A66-AE1E-E9EE03C1EF52}\" height=\"12\" width=\"14\" border=\"0\">",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1011143712",
+          "valor": "43229",
+          "tipo": "hidden"
+        }
+      ],
+      "chave_portal": "63938",
+      "itens": [
+        {
+          "descricao": "28975 - LÂMPADA INCANDESCENTE FILAMENTO REFORÇADO 100W E-27",
+          "quantidade": "300",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "11,9900",
+          "valor_total": "3.597,0000"
+        }
+      ],
+      "itens_texto": " Número Do Contrato:\n2-904-2026\n \n \n \nProduto\nQuantidade\nPeriodicidade\nLote\nPreço Unitário\nTotal\n1\n\t\n28975 - LÂMPADA INCANDESCENTE FILAMENTO REFORÇADO 100W E-27\n\t\n300\n\t\n1\n\t\nS/L\n\t\n11,9900\n\t\n3.597,0000\nItens:\n \t \n \n ",
+      "itens_extraidos": true,
+      "itens_quantidade": 1,
+      "itens_atualizados_em": "2026-12-17T08:10:58-03:00"
+    },
+    {
+      "numero": "2-770-2026",
+      "numero_portal": "2-770-2026",
+      "chave_registro": "2-770-2026#981474d9dbe9",
+      "licitacao": "2-IL-044-2026",
+      "data_assinatura": "11/12/2026",
+      "inicio_vigencia": "11/12/2026",
+      "fim_vigencia": "11/12/2027",
+      "orgao": "PREFEITURA MUNICIPAL DE TEIXEIRA DE FREITAS",
+      "tipo_contrato": "14 - Prestação de serviços",
+      "contratado": "*VIACAO AGUIA BRANCA SA",
+      "documento_contratado": "27.***.***/0001-**",
+      "objeto": "Contratação da empresa VIAÇÃO ÁGUIA BRANCA S A, para prestação de serviços de emissão de bilhetes de PASSAGENS TERRESTRES, a fim de atendas demandas da Secretaria Municipal de Administração e demais secretarias.",
+      "valor": "850.000,00",
+      "aditivos": "0",
+      "situacao": "CONCLUIDO",
+      "emergencial": "Não",
+      "linha_grade": [
+        "1",
+        "2-770-2026",
+        "2-IL-044-2026",
+        "11/12/2026",
+        "11/12/2026",
+        "11/12/2027",
+        "PREFEITURA MUNICIPAL DE TEIXEIRA DE FREITAS",
+        "14 - Prestação de serviços",
+        "*VIACAO AGUIA BRANCA SA",
+        "27.***.***/0001-**",
+        "Contratação da empresa VIAÇÃO ÁGUIA BRANCA S A, para prestação de serviços de emissão de bilhetes de PASSAGENS TERRESTRES, a fim de atendas demandas da Secretaria Municipal de Administração e demais secretarias.",
+        "850.000,00",
+        "0",
+        "",
+        "",
+        "",
+        "",
+        "CONCLUIDO",
+        "Não"
+      ],
+      "detalhes_texto": "DETALHES DO CONTRATO\nPREFEITURA MUNICIPAL DE TEIXEIRA DE FREITAS\nTeixeira de Freitas-BA\nNúmero\nData Celebração\nStatus\nValor do Contrato\nÓrgão\nValores dos Aditivos\nTipo Contrato\nNº da Lic\nValor Total Contrato\nDesastre\nLocal da Execução\nNº Proc. Adm\nVeículo de Publicação\nData Início\nData Fim\nPrazo (Meses)\nData Publicação\nVeículo de Publicação\nFavorecido / Contratado\nCPF\nObjeto do Contrato\n \n \n \nNúmero do Aditivo\nData da Celebração\nData da Publicação\nData Início Execução\nData do Término\nValor\nSituação\nAnexo(s)\nObjetivo\nNão existem dados a serem exibidos\n\t\nAditivos\n \n \n \nCód Dotação\nSubelemento\nUnidade\nProjeto/Atividade\nElem. de Despesa\nFonte de Recursos\nValor da Dotação\nValor Utilizado no Contrato\n1\n\t\n20383315000000 - 2026\n\t\n \n\t\n0501 - SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO - 2026\n\t\n2038 - MANUTENÇÃO DA SEC MUN DE ADMINISTRAÇÃO\n\t\n3390330000 - Passagens e Despesas com Locomoção\n\t\n15000000 - Recursos não Vinculados de Impostos PM\n\t\n160.000,00\n\t\n0,00\n\n\n2\n\t\n22073315001002 - 2026\n\t\n \n\t\n0802 - FUNDO MUNICIPAL DE SAUDE DE TEIXEIRA DE FREITAS - 2026\n\t\n2207 - MANUTENÇÃO DOS SERVIÇOS DO FUNDO MUNICIPAL DE SAÚDE\n\t\n3390330000 - Passagens e Despesas com Locomoção\n\t\n15001002 - Recursos não Vinculados de Impostos - FMS\n\t\n702.000,00\n\t\n0,00\n\n\n3\n\t\n22023316000000 - 2026\n\t\n \n\t\n0802 - FUNDO MUNICIPAL DE SAUDE DE TEIXEIRA DE FREITAS - 2026\n\t\n2202 - MANUTENÇÃO DAS AÇÕES DA ATENÇÃO ESPECIALIZADA EM SAÚDE\n\t\n3390330000 - Passagens e Despesas com Locomoção\n\t\n16000000 - Transf. de Recursos do SUS - Governo Federal - Bloco de Manutenção das ASPS\n\t\n936.000,00\n\t\n0,00\n\n\n4\n\t\n23013315000000 - 2026\n\t\n \n\t\n1001 - SECRETARIA MUNICIPAL DE PROMOÇÃO SOCIAL - 2026\n\t\n2301 - MANUTENÇÃO DOS SERVIÇOS DA SEC. MUNICIPAL DE PROMOÇÃO SOCIAL\n\t\n3390330000 - Passagens e Despesas com Locomoção\n\t\n15000000 - Recursos não vinculados de Impostos FMAS\n\t\n24.000,00\n\t\n0,00\n\n\n5\n\t\n23023315000000 - 2026\n\t\n \n\t\n1001 - SECRETARIA MUNICIPAL DE PROMOÇÃO SOCIAL - 2026\n\t\n2302 - MANUTENÇÃO DAS AÇÕES DO CONSELHO TUTELAR\n\t\n3390330000 - Passagens e Despesas com Locomoção\n\t\n15000000 - Recursos não vinculados de Impostos FMAS\n\t\n12.000,00\n\t\n0,00\n\n\n6\n\t\n23093315000000 - 2026\n\t\n \n\t\n1002 - FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL - 2026\n\t\n2309 - GESTÃO DO BLOCO DOS BENEFÍCIOS ASSISTENCIAIS\n\t\n3390330000 - Passagens e Despesas com Locomoção\n\t\n15000000 - Recursos não vinculados de Impostos FMAS\n\t\n16.000,00\n\t\n0,00\n\n\n7\n\t\n23093316610000 - 2026\n\t\n \n\t\n1002 - FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL - 2026\n\t\n2309 - GESTÃO DO BLOCO DOS BENEFÍCIOS ASSISTENCIAIS\n\t\n3390330000 - Passagens e Despesas com Locomoção\n\t\n16610000 - Transferência de Recursos dos Fundos Estaduais de Assistência Social - FEAS\n\t\n2.000,00\n\t\n0,00\n\n\n8\n\t\n23183316600000 - 2026\n\t\n \n\t\n1002 - FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL - 2026\n\t\n2318 - BLOCO DE GESTÃO DO PROGRAMA BOLSA FAMÍLIA E CADASTRO ÚNICO\n\t\n3390330000 - Passagens e Despesas com Locomoção\n\t\n16600000 - Transferência de Recursos do Fundo Nacional de Assistência Social - FNAS\n\t\n10.000,00\n\t\n0,00\n\n\n9\n\t\n23373315000000 - 2026\n\t\n \n\t\n1002 - FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL - 2026\n\t\n2337 - BLOCO DA PROTEÇÃO SOCIAL BÁSICA\n\t\n3390330000 - Passagens e Despesas com Locomoção\n\t\n15000000 - Recursos não vinculados de Impostos FMAS\n\t\n6.000,00\n\t\n0,00\n\n\n10\n\t\n23373316600000 - 2026\n\t\n \n\t\n1002 - FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL - 2026\n\t\n2337 - BLOCO DA PROTEÇÃO SOCIAL BÁSICA\n\t\n3390330000 - Passagens e Despesas com Locomoção\n\t\n16600000 - Transferência de Recursos do Fundo Nacional de Assistência Social - FNAS\n\t\n6.000,00\n\t\n0,00\n\n\n11\n\t\n23383315000000 - 2026\n\t\n \n\t\n1002 - FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL - 2026\n\t\n2338 - BLOCO DA PROTEÇÃO SOCIAL ESPECIAL DE MÉDIA E ALTA COMPLEXIDADE (MAC)\n\t\n3390330000 - Passagens e Despesas com Locomoção\n\t\n15000000 - Recursos não vinculados de Impostos FMAS\n\t\n12.000,00\n\t\n0,00\n\n\n12\n\t\n23383316600000 - 2026\n\t\n \n\t\n1002 - FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL - 2026\n\t\n2338 - BLOCO DA PROTEÇÃO SOCIAL ESPECIAL DE MÉDIA E ALTA COMPLEXIDADE (MAC)\n\t\n3390330000 - Passagens e Despesas com Locomoção\n\t\n16600000 - Transferência de Recursos do Fundo Nacional de Assistência Social - FNAS\n\t\n3.000,00\n\t\n0,00\n\n\n13\n\t\n20533315001001 - 2026\n\t\n \n\t\n1202 - FUNDO MUNICIPAL DE EDUCAÇÃO TEIXEIRA DE FREITAS - 2026\n\t\n2053 - MANUTENÇÃO DOS SERVIÇOS DA SECRETARIA MUNICIPAL DE EDUCAÇÃO\n\t\n3390330000 - Passagens e Despesas com Locomoção\n\t\n15001001 - Recursos não Vinculados de Impostos - FME\n\t\n59.000,00\n\t\n0,00\nDotações\n \t \n \n ",
+      "detalhes_campos": [
+        {
+          "id": "",
+          "nome": "sys",
+          "valor": "PTP",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "formID",
+          "valor": "8825",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "action",
+          "valor": "form",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "param",
+          "valor": "post",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WEBRUN-CSRFTOKEN",
+          "valor": "3jBNRkSX7Ud0r1Fe53O5",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "goto",
+          "valor": "1",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "invisibleFields",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "storedProcedureName",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "storedProcedureParams",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1143919",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1143920",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1143918",
+          "valor": "PREFEITURA MUNICIPAL DE TEIXEIRA DE FREITAS",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1143921",
+          "valor": "Teixeira de Freitas-BA",
+          "tipo": "hidden"
+        },
+        {
+          "id": "WFRInput1143939",
+          "nome": "WFRInput1143939",
+          "valor": "2-770-2026",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143940",
+          "nome": "WFRInput1143940",
+          "valor": "11/12/2026",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143941",
+          "nome": "WFRInput1143941",
+          "valor": "CONCLUIDO",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143942",
+          "nome": "WFRInput1143942",
+          "valor": "850.000,00",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143943",
+          "nome": "WFRInput1143943",
+          "valor": "PREFEITURA MUNICIPAL DE TEIXEIRA DE FREITAS",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143944",
+          "nome": "WFRInput1143944",
+          "valor": "0,00",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143945",
+          "nome": "WFRInput1143945",
+          "valor": "14 - Prestação de serviços",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143946",
+          "nome": "WFRInput1143946",
+          "valor": "2-IL-044-2026",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143947",
+          "nome": "WFRInput1143947",
+          "valor": "850.000,00",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143948",
+          "nome": "WFRInput1143948",
+          "valor": "Não",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143949",
+          "nome": "WFRInput1143949",
+          "valor": "",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143950",
+          "nome": "WFRInput1143950",
+          "valor": "",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143951",
+          "nome": "WFRInput1143951",
+          "valor": "11/12/2026",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143952",
+          "nome": "WFRInput1143952",
+          "valor": "11/12/2027",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143953",
+          "nome": "WFRInput1143953",
+          "valor": "12",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143954",
+          "nome": "WFRInput1143954",
+          "valor": "",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143955",
+          "nome": "WFRInput1143955",
+          "valor": "DIARIO  OFICIAL DO MUNICIPIO",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143956",
+          "nome": "WFRInput1143956",
+          "valor": "*VIACAO AGUIA BRANCA SA",
+          "tipo": "text"
+        },
+        {
+          "id": "WFRInput1143957",
+          "nome": "WFRInput1143957",
+          "valor": "27.***.***/0001-**",
+          "tipo": "text"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput377065612",
+          "valor": "63941",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput694657792",
+          "valor": "2-770-2026",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1446625673",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput447225480",
+          "valor": "2026",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1799559694",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput415706965",
+          "valor": "<strong>CNPJ:</strong>",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput92014077",
+          "valor": "<strong>Fundamento Legal:</strong>",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1446625673",
+          "valor": "",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1699479028",
+          "valor": "PREFEITURA MUNICIPAL DE TEIXEIRA DE FREITAS",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput2113523652",
+          "valor": "AVENIDA MARECHAL CASTELO BRANCO, 145",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1230726748",
+          "valor": "CENTRO",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput988951983",
+          "valor": "<img src=\"openImageStreamFromGalery.do?sys=PTP&amp;formID=9745&amp;guid={DC6B3C55-0731-4A66-AE1E-E9EE03C1EF52}\" height=\"12\" width=\"14\" border=\"0\">",
+          "tipo": "hidden"
+        },
+        {
+          "id": "",
+          "nome": "WFRInput1011143712",
+          "valor": "43658",
+          "tipo": "hidden"
+        }
+      ],
+      "chave_portal": "63941",
+      "itens": [
+        {
+          "descricao": "9903311825 - SERVIÇO DE EMISSÃO DE BILHETES DE PASSAGENS TERRESTRES",
+          "quantidade": "1",
+          "periodicidade": "1",
+          "lote": "S/L",
+          "valor_unitario": "850.000,0000",
+          "valor_total": "850.000,0000"
+        }
+      ],
+      "itens_texto": " Número Do Contrato:\n2-770-2026\n \n \n \nProduto\nQuantidade\nPeriodicidade\nLote\nPreço Unitário\nTotal\n1\n\t\n9903311825 - SERVIÇO DE EMISSÃO DE BILHETES DE PASSAGENS TERRESTRES\n\t\n1\n\t\n1\n\t\nS/L\n\t\n850.000,0000\n\t\n850.000,0000\nItens:\n \t \n \n ",
+      "itens_extraidos": true,
+      "itens_quantidade": 1,
+      "itens_atualizados_em": "2026-12-17T08:11:02-03:00"
     }
   ]
 }
